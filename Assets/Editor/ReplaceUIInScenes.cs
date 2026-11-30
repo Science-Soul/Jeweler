@@ -11,7 +11,7 @@ public class ReplaceChildUIInScenes : EditorWindow
         // 1. Путь к префабу вашей новой панели способностей
         GameObject panelPrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Instruments/Instruments.prefab");
         // 2. Папка со сценами уровней
-        string scenesFolder = "Assets/Scenes/Story";
+        string scenesFolder = "Assets/Scenes/ExtraLevels";
 
         // 3. Имя родительского объекта на сцене (куда нужно положить префаб)
         string parentObjectName = "---GAME---";

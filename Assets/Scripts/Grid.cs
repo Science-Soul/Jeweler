@@ -1,4 +1,4 @@
-using System;
+п»їusing System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
@@ -22,7 +22,7 @@ public class Grid : MonoBehaviour
     };
 
     [System.Serializable]
-    public struct PiecePrefab //Структура для передачи данных из инспектора в словарь плиток
+    public struct PiecePrefab //РЎС‚СЂСѓРєС‚СѓСЂР° РґР»СЏ РїРµСЂРµРґР°С‡Рё РґР°РЅРЅС‹С… РёР· РёРЅСЃРїРµРєС‚РѕСЂР° РІ СЃР»РѕРІР°СЂСЊ РїР»РёС‚РѕРє
     {
         public PieceType type;
         public GameObject prefab;
@@ -36,13 +36,13 @@ public class Grid : MonoBehaviour
         public int y;
     };
 
-    [Header("Размер игрового поля")]
+    [Header("Р Р°Р·РјРµСЂ РёРіСЂРѕРІРѕРіРѕ РїРѕР»СЏ")]
     public int xDim;
     public int yDim;
 
     public Level level;
 
-    public float fillTIme; //Время заполнения игрового поля
+    public float fillTIme; //Р’СЂРµРјСЏ Р·Р°РїРѕР»РЅРµРЅРёСЏ РёРіСЂРѕРІРѕРіРѕ РїРѕР»СЏ
 
     public PiecePrefab[] piecePrefabs;
     public GameObject backgroundPrefab;
@@ -60,9 +60,9 @@ public class Grid : MonoBehaviour
 
     public PiecePosition[] initialPieces;
 
-    private Dictionary<PieceType, GameObject> piecePrefabDict; //Словарь для плиток
+    private Dictionary<PieceType, GameObject> piecePrefabDict; //РЎР»РѕРІР°СЂСЊ РґР»СЏ РїР»РёС‚РѕРє
 
-    private GamePiece[,] pieces; //Игровые плитки
+    private GamePiece[,] pieces; //РРіСЂРѕРІС‹Рµ РїР»РёС‚РєРё
 
     public GamePiece GetPiece(int x, int y)
     {
@@ -71,9 +71,9 @@ public class Grid : MonoBehaviour
         else return null;
     } 
 
-    private bool inverse = false; //изменить направление движения плитки
+    private bool inverse = false; //РёР·РјРµРЅРёС‚СЊ РЅР°РїСЂР°РІР»РµРЅРёРµ РґРІРёР¶РµРЅРёСЏ РїР»РёС‚РєРё
 
-    private GamePiece pressedPiece; //Нажатая и выделенная плитки
+    private GamePiece pressedPiece; //РќР°Р¶Р°С‚Р°СЏ Рё РІС‹РґРµР»РµРЅРЅР°СЏ РїР»РёС‚РєРё
     private GamePiece enteredPiece;
 
     public bool gameOver;
@@ -98,7 +98,7 @@ public class Grid : MonoBehaviour
         DOTween.Init();
         gridAudioSource = GetComponent<AudioSource>();
         anvilPieces = new AnvilPiece[xDim, yDim];
-        piecePrefabDict = new Dictionary<PieceType, GameObject>(); //Загрузили префабы плиток в словарь
+        piecePrefabDict = new Dictionary<PieceType, GameObject>(); //Р—Р°РіСЂСѓР·РёР»Рё РїСЂРµС„Р°Р±С‹ РїР»РёС‚РѕРє РІ СЃР»РѕРІР°СЂСЊ
 
         for (int i = 0; i < piecePrefabs.Length; i++)
         {
@@ -108,12 +108,12 @@ public class Grid : MonoBehaviour
             }
         }
 
-        for (int x = 0; x < xDim; x++) //Создали поле для плиток из фона
+        for (int x = 0; x < xDim; x++) //РЎРѕР·РґР°Р»Рё РїРѕР»Рµ РґР»СЏ РїР»РёС‚РѕРє РёР· С„РѕРЅР°
         {
             for (int y = 0; y < yDim; y++)
             {
                 GameObject background = Instantiate(backgroundPrefab, GetWorldPosition(x, y), Quaternion.identity, this.transform);
-                if (((x + y) % 2 == 0)) // раскрашиваем в шахматном порядке в 2 цвета
+                if (((x + y) % 2 == 0)) // СЂР°СЃРєСЂР°С€РёРІР°РµРј РІ С€Р°С…РјР°С‚РЅРѕРј РїРѕСЂСЏРґРєРµ РІ 2 С†РІРµС‚Р°
                 {
                     background.GetComponent<SpriteRenderer>().color = new Color(0, 0, 0, 1);
                 }
@@ -121,7 +121,7 @@ public class Grid : MonoBehaviour
             }
         }
 
-        for (int i = 0; i < anvilPositions.Length; i++) //Заменили указанные в инспекторе плитки фона на плитки наковальни
+        for (int i = 0; i < anvilPositions.Length; i++) //Р—Р°РјРµРЅРёР»Рё СѓРєР°Р·Р°РЅРЅС‹Рµ РІ РёРЅСЃРїРµРєС‚РѕСЂРµ РїР»РёС‚РєРё С„РѕРЅР° РЅР° РїР»РёС‚РєРё РЅР°РєРѕРІР°Р»СЊРЅРё
         {
             int x = anvilPositions[i].x;
             int y = anvilPositions[i].y;
@@ -130,9 +130,9 @@ public class Grid : MonoBehaviour
             anvilPieces[x, y].Init(x, y, this, anvilPositions[i].anvilColor);
         }
 
-        pieces = new GamePiece[xDim, yDim]; //Создали массив плиток и расположили на поле
+        pieces = new GamePiece[xDim, yDim]; //РЎРѕР·РґР°Р»Рё РјР°СЃСЃРёРІ РїР»РёС‚РѕРє Рё СЂР°СЃРїРѕР»РѕР¶РёР»Рё РЅР° РїРѕР»Рµ
 
-        for (int i = 0; i < initialPieces.Length; i++) // сначала особые плитки
+        for (int i = 0; i < initialPieces.Length; i++) // СЃРЅР°С‡Р°Р»Р° РѕСЃРѕР±С‹Рµ РїР»РёС‚РєРё
         {
             if (initialPieces[i].x >= 0 && initialPieces[i].x < xDim
                 && initialPieces[i].y >= 0 && initialPieces[i].y < yDim)
@@ -148,7 +148,7 @@ public class Grid : MonoBehaviour
             {
                 if (pieces[x, y] == null)
                 {
-                    SpawnNewPiece(x, y, PieceType.EMPTY); //Заполняем поле пустыми клетками
+                    SpawnNewPiece(x, y, PieceType.EMPTY); //Р—Р°РїРѕР»РЅСЏРµРј РїРѕР»Рµ РїСѓСЃС‚С‹РјРё РєР»РµС‚РєР°РјРё
                 }
             }
         }
@@ -171,7 +171,7 @@ public class Grid : MonoBehaviour
             yield return new WaitForSeconds(fillTIme);
             while (FillStep())
             {
-                inverse = !inverse; //Меняем направление после каждого цикла заполнения
+                inverse = !inverse; //РњРµРЅСЏРµРј РЅР°РїСЂР°РІР»РµРЅРёРµ РїРѕСЃР»Рµ РєР°Р¶РґРѕРіРѕ С†РёРєР»Р° Р·Р°РїРѕР»РЅРµРЅРёСЏ
                 yield return new WaitForSeconds(fillTIme);
             }
 
@@ -181,7 +181,7 @@ public class Grid : MonoBehaviour
         isFilling = false;
         OnGridFilled?.Invoke();
 
-        // проверка на возможные комбинации
+        // РїСЂРѕРІРµСЂРєР° РЅР° РІРѕР·РјРѕР¶РЅС‹Рµ РєРѕРјР±РёРЅР°С†РёРё
         if (IsMatchesAvailable())
         {
             //Debug.Log("Matches available");
@@ -240,10 +240,10 @@ public class Grid : MonoBehaviour
         //yield return new WaitForSeconds(fillTIme);
         onComplete?.Invoke();
     }
-    //Делает один проход по всему полю. А надо прогонять, пока все пустоты не уйдут.
-    bool FillStep() //Проверяет, есть ли в ряду на уровень ниже пустые клетки, перемещает плитку в пустое место, возвращает тру
+    //Р”РµР»Р°РµС‚ РѕРґРёРЅ РїСЂРѕС…РѕРґ РїРѕ РІСЃРµРјСѓ РїРѕР»СЋ. Рђ РЅР°РґРѕ РїСЂРѕРіРѕРЅСЏС‚СЊ, РїРѕРєР° РІСЃРµ РїСѓСЃС‚РѕС‚С‹ РЅРµ СѓР№РґСѓС‚.
+    bool FillStep() //РџСЂРѕРІРµСЂСЏРµС‚, РµСЃС‚СЊ Р»Рё РІ СЂСЏРґСѓ РЅР° СѓСЂРѕРІРµРЅСЊ РЅРёР¶Рµ РїСѓСЃС‚С‹Рµ РєР»РµС‚РєРё, РїРµСЂРµРјРµС‰Р°РµС‚ РїР»РёС‚РєСѓ РІ РїСѓСЃС‚РѕРµ РјРµСЃС‚Рѕ, РІРѕР·РІСЂР°С‰Р°РµС‚ С‚СЂСѓ
     {
-        bool movedPiece = false; //Для всех рядов, начиная с предпоследнего (второй снизу), опускаем плитки в пустые ячейки
+        bool movedPiece = false; //Р”Р»СЏ РІСЃРµС… СЂСЏРґРѕРІ, РЅР°С‡РёРЅР°СЏ СЃ РїСЂРµРґРїРѕСЃР»РµРґРЅРµРіРѕ (РІС‚РѕСЂРѕР№ СЃРЅРёР·Сѓ), РѕРїСѓСЃРєР°РµРј РїР»РёС‚РєРё РІ РїСѓСЃС‚С‹Рµ СЏС‡РµР№РєРё
         for (int y = yDim - 2; y >= 0; y--)
         {
             for (int loopX = 0; loopX < xDim; loopX++)
@@ -252,7 +252,7 @@ public class Grid : MonoBehaviour
 
                 if (inverse)
                 {
-                    x = xDim - 1 - loopX; //При инверсии идем от конца строки к началу
+                    x = xDim - 1 - loopX; //РџСЂРё РёРЅРІРµСЂСЃРёРё РёРґРµРј РѕС‚ РєРѕРЅС†Р° СЃС‚СЂРѕРєРё Рє РЅР°С‡Р°Р»Сѓ
                 }
                 GamePiece piece = pieces[x, y];
 
@@ -268,7 +268,7 @@ public class Grid : MonoBehaviour
                         SpawnNewPiece(x, y, PieceType.EMPTY);
                         movedPiece = true;
                     }
-                    else //Если код для движения вниз не сработает, идем по диагонали
+                    else //Р•СЃР»Рё РєРѕРґ РґР»СЏ РґРІРёР¶РµРЅРёСЏ РІРЅРёР· РЅРµ СЃСЂР°Р±РѕС‚Р°РµС‚, РёРґРµРј РїРѕ РґРёР°РіРѕРЅР°Р»Рё
                     {
                         for (int diag = -1; diag <= 1; diag++)
                         {
@@ -289,7 +289,7 @@ public class Grid : MonoBehaviour
                                     {
                                         bool hasPieceAbove = true;
 
-                                        for (int aboveY = y; aboveY >= 0; aboveY--) //Все элементы над пустым пространством
+                                        for (int aboveY = y; aboveY >= 0; aboveY--) //Р’СЃРµ СЌР»РµРјРµРЅС‚С‹ РЅР°Рґ РїСѓСЃС‚С‹Рј РїСЂРѕСЃС‚СЂР°РЅСЃС‚РІРѕРј
                                         {
                                             GamePiece pieceAbove = pieces[diagX, aboveY];
 
@@ -323,7 +323,7 @@ public class Grid : MonoBehaviour
             }
         }
 
-        for (int x = 0; x < xDim; x++) //Верхний ряд заполняется отдельно, потому что над ним ничего нет. Спавним новые плитки.
+        for (int x = 0; x < xDim; x++) //Р’РµСЂС…РЅРёР№ СЂСЏРґ Р·Р°РїРѕР»РЅСЏРµС‚СЃСЏ РѕС‚РґРµР»СЊРЅРѕ, РїРѕС‚РѕРјСѓ С‡С‚Рѕ РЅР°Рґ РЅРёРј РЅРёС‡РµРіРѕ РЅРµС‚. РЎРїР°РІРЅРёРј РЅРѕРІС‹Рµ РїР»РёС‚РєРё.
         {
             GamePiece pieceBelow = pieces[x, 0];
 
@@ -367,13 +367,13 @@ public class Grid : MonoBehaviour
         return movedPiece;
     }
 
-    public Vector2 GetWorldPosition(int x, int y) //Сдвигаем игровое поле по центру
+    public Vector2 GetWorldPosition(int x, int y) //РЎРґРІРёРіР°РµРј РёРіСЂРѕРІРѕРµ РїРѕР»Рµ РїРѕ С†РµРЅС‚СЂСѓ
     {
         return new Vector2(transform.position.x - xDim / 2.0f + x,
             transform.position.y + yDim / 2.0f - y);
     }
 
-    public GamePiece SpawnNewPiece(int x, int y, PieceType type) //Создаем новую плитку типа type в позиции х,у
+    public GamePiece SpawnNewPiece(int x, int y, PieceType type) //РЎРѕР·РґР°РµРј РЅРѕРІСѓСЋ РїР»РёС‚РєСѓ С‚РёРїР° type РІ РїРѕР·РёС†РёРё С…,Сѓ
     {
         GameObject newPiece = Instantiate(piecePrefabDict[type], GetWorldPosition(x, y), Quaternion.identity, this.transform);
         pieces[x, y] = newPiece.GetComponent<GamePiece>();
@@ -438,10 +438,10 @@ public class Grid : MonoBehaviour
 
                 ClearAllValidMatches();
 
-                // Это было для того, чтобы специальные фишки взрывались при обмене, даже если
-                // комбинацию образует только вторая фишка???
-                // Автор странный... А из-за плохого перевода я не понял, зачем это делалось.
-                // Мне это не нужно.
+                // Р­С‚Рѕ Р±С‹Р»Рѕ РґР»СЏ С‚РѕРіРѕ, С‡С‚РѕР±С‹ СЃРїРµС†РёР°Р»СЊРЅС‹Рµ С„РёС€РєРё РІР·СЂС‹РІР°Р»РёСЃСЊ РїСЂРё РѕР±РјРµРЅРµ, РґР°Р¶Рµ РµСЃР»Рё
+                // РєРѕРјР±РёРЅР°С†РёСЋ РѕР±СЂР°Р·СѓРµС‚ С‚РѕР»СЊРєРѕ РІС‚РѕСЂР°СЏ С„РёС€РєР°???
+                // РђРІС‚РѕСЂ СЃС‚СЂР°РЅРЅС‹Р№... Рђ РёР·-Р·Р° РїР»РѕС…РѕРіРѕ РїРµСЂРµРІРѕРґР° СЏ РЅРµ РїРѕРЅСЏР», Р·Р°С‡РµРј СЌС‚Рѕ РґРµР»Р°Р»РѕСЃСЊ.
+                // РњРЅРµ СЌС‚Рѕ РЅРµ РЅСѓР¶РЅРѕ.
                 /*if (piece1.Type == PieceType.ROW_CLEAR || piece1.Type == PieceType.COLUMN_CLEAR)
                 {
                     ClearPiece(piece1.X, piece1.Y);
@@ -526,11 +526,11 @@ public class Grid : MonoBehaviour
                 for (int xOffset = 1; xOffset < xDim; xOffset++)
                 {
                     int x;
-                    if (dir == 0) //Влево
+                    if (dir == 0) //Р’Р»РµРІРѕ
                     {
                         x = newX - xOffset;
                     }
-                    else //Вправо
+                    else //Р’РїСЂР°РІРѕ
                     {
                         x = newX + xOffset;
                     }
@@ -541,10 +541,10 @@ public class Grid : MonoBehaviour
                     }
 
                     if (pieces[x, newY].IsColored() && pieces[x, newY].ColorComponent.Color == color)
-                    {//Если плитки совпали, добавляем в список
+                    {//Р•СЃР»Рё РїР»РёС‚РєРё СЃРѕРІРїР°Р»Рё, РґРѕР±Р°РІР»СЏРµРј РІ СЃРїРёСЃРѕРє
                         horizontalPieces.Add(pieces[x, newY]);
                     }
-                    else //Как только наткнулись на другую плитку, в этом направлении больше не идем, заканчиваем цикл
+                    else //РљР°Рє С‚РѕР»СЊРєРѕ РЅР°С‚РєРЅСѓР»РёСЃСЊ РЅР° РґСЂСѓРіСѓСЋ РїР»РёС‚РєСѓ, РІ СЌС‚РѕРј РЅР°РїСЂР°РІР»РµРЅРёРё Р±РѕР»СЊС€Рµ РЅРµ РёРґРµРј, Р·Р°РєР°РЅС‡РёРІР°РµРј С†РёРєР»
                     {
                         break;
                     }
@@ -559,7 +559,7 @@ public class Grid : MonoBehaviour
                 }
             }
 
-            //Поиск вертикальных совпадений для L-T фигур
+            //РџРѕРёСЃРє РІРµСЂС‚РёРєР°Р»СЊРЅС‹С… СЃРѕРІРїР°РґРµРЅРёР№ РґР»СЏ L-T С„РёРіСѓСЂ
             if (horizontalPieces.Count >= 3)
             {
                 for (int i = 0; i < horizontalPieces.Count; i++)
@@ -569,11 +569,11 @@ public class Grid : MonoBehaviour
                         for (int yOffset = 1; yOffset < yDim; yOffset++)
                         {
                             int y;
-                            if (dir == 0) //Вверх
+                            if (dir == 0) //Р’РІРµСЂС…
                             {
                                 y = newY - yOffset;
                             }
-                            else //Вниз
+                            else //Р’РЅРёР·
                             {
                                 y = newY + yOffset;
                             }
@@ -626,11 +626,11 @@ public class Grid : MonoBehaviour
                 for (int yOffset = 1; yOffset < yDim; yOffset++)
                 {
                     int y;
-                    if (dir == 0) //Вверх
+                    if (dir == 0) //Р’РІРµСЂС…
                     {
                         y = newY - yOffset;
                     }
-                    else //Влево
+                    else //Р’Р»РµРІРѕ
                     {
                         y = newY + yOffset;
                     }
@@ -660,7 +660,7 @@ public class Grid : MonoBehaviour
                 }
             }
 
-            //Поиск горизонтальных совпадений для L-T фигур
+            //РџРѕРёСЃРє РіРѕСЂРёР·РѕРЅС‚Р°Р»СЊРЅС‹С… СЃРѕРІРїР°РґРµРЅРёР№ РґР»СЏ L-T С„РёРіСѓСЂ
             if (verticalPieces.Count >= 3)
             {
                 for (int i = 0; i < verticalPieces.Count; i++)
@@ -670,11 +670,11 @@ public class Grid : MonoBehaviour
                         for (int xOffset = 1; xOffset < xDim; xOffset++)
                         {
                             int x;
-                            if (dir == 0) //Влево
+                            if (dir == 0) //Р’Р»РµРІРѕ
                             {
                                 x = newX - xOffset;
                             }
-                            else //Вправо
+                            else //Р’РїСЂР°РІРѕ
                             {
                                 x = newX + xOffset;
                             }
@@ -801,18 +801,19 @@ public class Grid : MonoBehaviour
     {
         if (pieces[x, y].IsClearable() && !pieces[x, y].ClearableComponent.IsBeingCleared)
         {
-            // Сначала работаем с наковальней
+            // РЎРЅР°С‡Р°Р»Р° СЂР°Р±РѕС‚Р°РµРј СЃ РЅР°РєРѕРІР°Р»СЊРЅРµР№
             if (anvilPieces[x, y] != null && pieces[x, y].ColorComponent.Color == anvilPieces[x, y].AnvilColor)
             {
                 anvilPieces[x, y].Activate();
             }
 
-            if (anvilPieces[x, y] != null && pieces[x, y].ColorComponent.Color != anvilPieces[x, y].AnvilColor)
+            // Р—РґРµСЃСЊ Р±Р»РѕРєРёСЂРѕРІРєР° РЅР°РєРѕРІР°Р»РµРЅ. РџРѕРєР° РѕС‚РєР»СЋС‡РёРј РµРµ. РќСѓР¶РЅРѕ Р±СѓРґРµС‚ РїРµСЂРµРїРёСЃР°С‚СЊ СЌС‚РѕС‚ РєРѕРґ С‚Р°Рє, С‡С‚РѕР±С‹ РјРѕР¶РЅРѕ Р±С‹Р»Рѕ РІРєР»СЋС‡Р°С‚СЊ СЃРёС‚СѓР°С‚РёРІРЅРѕ.
+            /*if (anvilPieces[x, y] != null && pieces[x, y].ColorComponent.Color != anvilPieces[x, y].AnvilColor)
             {
                 anvilPieces[x, y].Lock();
-            }
+            }*/
 
-            // Теперь удаляем фишку
+            // РўРµРїРµСЂСЊ СѓРґР°Р»СЏРµРј С„РёС€РєСѓ
             pieces[x, y].ClearableComponent.Clear();
             SpawnNewPiece(x, y, PieceType.EMPTY);
 
@@ -909,13 +910,13 @@ public class Grid : MonoBehaviour
     public bool IsMatchesAvailable()
     {
         
-        // Я ПОМЕНЯЛ МЕСТАМИ Х И У!!! 20.11.2025, поэтому в комментах строки и столбцы надо поменять местами
+        // РЇ РџРћРњР•РќРЇР› РњР•РЎРўРђРњР РҐ Р РЈ!!! 20.11.2025, РїРѕСЌС‚РѕРјСѓ РІ РєРѕРјРјРµРЅС‚Р°С… СЃС‚СЂРѕРєРё Рё СЃС‚РѕР»Р±С†С‹ РЅР°РґРѕ РїРѕРјРµРЅСЏС‚СЊ РјРµСЃС‚Р°РјРё
         //
         // 0*0
         // 0*0
         // 000
         // 0*0
-        for (int x = 0; x < xDim; x++) // строка x = const
+        for (int x = 0; x < xDim; x++) // СЃС‚СЂРѕРєР° x = const
         {
             for (int y = 0; y < yDim - 3; y++)
             {
@@ -1019,7 +1020,7 @@ public class Grid : MonoBehaviour
         // **0*
         // 000
         // 000
-        for (int y = 0; y < yDim; y++) // строка у = const
+        for (int y = 0; y < yDim; y++) // СЃС‚СЂРѕРєР° Сѓ = const
         {
             for (int x = 0; x < xDim - 3; x++)
             {
