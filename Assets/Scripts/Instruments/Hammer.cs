@@ -79,7 +79,7 @@ public class Hammer : Instrument
 
     override protected void ShrinkCollider()
     {
-        col.offset = new Vector2(0.4f, 0.38f);
+        col.offset = new Vector2(-0.5f, 0.2f);
         col.radius = 0.0001f;
     }
 }
