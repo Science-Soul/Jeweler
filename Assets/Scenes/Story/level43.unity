@@ -123,6 +123,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!224 &87259121 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+  m_PrefabInstance: {fileID: 614738951}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &91298523
 GameObject:
   m_ObjectHideFlags: 0
@@ -460,7 +465,7 @@ RectTransform:
   - {fileID: 1970138254}
   - {fileID: 867665972}
   m_Father: {fileID: 2697300972548000574}
-  m_RootOrder: 5
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -1577,6 +1582,103 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6cafc8ee08506b44db3e5f7c5de0badc, type: 3}
+--- !u!1001 &614738951
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 2697300972548000574}
+    m_Modifications:
+    - target: {fileID: 9164342073997240880, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_Name
+      value: HammerForHintsPic
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 701
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -311
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9164342073997240881, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d8c108841b15a7747b8e3e8ad79c3813, type: 3}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -1963,7 +2065,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   gameOver: {fileID: 464528517}
   currentTotalPiecesCollected: 0
-  initialInstrumentCharge: 0
+  initialInstrumentCharge: 100
   grid: {fileID: 1260698029}
   hud: {fileID: 5135346660645137617}
   type: 0
@@ -1980,7 +2082,7 @@ MonoBehaviour:
     remainingScore: 100
   - color: 5
     remainingScore: 100
-  numberOfInstrumentsAwailable: 1
+  numberOfInstrumentsAwailable: 5
   instruments:
   - {fileID: 0}
   - {fileID: 0}
@@ -2306,7 +2408,7 @@ RectTransform:
   - {fileID: 1785319213}
   - {fileID: 449827718}
   m_Father: {fileID: 2697300972548000574}
-  m_RootOrder: 9
+  m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -4822,7 +4924,7 @@ RectTransform:
   - {fileID: 2075700901102681939}
   - {fileID: 5136438784023003934}
   m_Father: {fileID: 2697300972548000574}
-  m_RootOrder: 4
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -4861,6 +4963,7 @@ RectTransform:
   m_Children:
   - {fileID: 3385635800483685095}
   - {fileID: 4740813833509123011}
+  - {fileID: 87259121}
   - {fileID: 4546958605774423927}
   - {fileID: 5334893405908566833}
   - {fileID: 2559576635394222810}
@@ -5448,7 +5551,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &4546958605774423927
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5464,7 +5567,7 @@ RectTransform:
   - {fileID: 1887219075517600855}
   - {fileID: 4430967730800312945}
   m_Father: {fileID: 2697300972548000574}
-  m_RootOrder: 2
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -5921,7 +6024,7 @@ RectTransform:
   - {fileID: 5334893407310994474}
   - {fileID: 5334893407897747194}
   m_Father: {fileID: 2697300972548000574}
-  m_RootOrder: 3
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -7190,7 +7293,7 @@ RectTransform:
   m_Children:
   - {fileID: 8053886409270860070}
   m_Father: {fileID: 2697300972548000574}
-  m_RootOrder: 7
+  m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -7295,7 +7398,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2697300972548000574}
-  m_RootOrder: 6
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 70.89}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -7316,7 +7419,7 @@ RectTransform:
   m_Children:
   - {fileID: 342041236771492876}
   m_Father: {fileID: 2697300972548000574}
-  m_RootOrder: 8
+  m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}

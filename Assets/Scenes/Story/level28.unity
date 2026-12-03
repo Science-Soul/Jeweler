@@ -809,7 +809,7 @@ MonoBehaviour:
   remainingScores:
   - color: 1
     remainingScore: 20
-  numberOfInstrumentsAwailable: 1
+  numberOfInstrumentsAwailable: 3
   instruments:
   - {fileID: 0}
   - {fileID: 0}
