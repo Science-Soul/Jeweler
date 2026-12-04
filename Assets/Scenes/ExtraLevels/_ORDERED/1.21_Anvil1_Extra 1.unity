@@ -7173,7 +7173,7 @@ MonoBehaviour:
   remainingScores:
   - color: 4
     remainingScore: 4
-  numberOfInstrumentsAwailable: 0
+  numberOfInstrumentsAwailable: 1
   instruments:
   - {fileID: 0}
 --- !u!1 &817446479

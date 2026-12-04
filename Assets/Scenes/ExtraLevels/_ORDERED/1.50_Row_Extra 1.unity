@@ -3498,7 +3498,7 @@ MonoBehaviour:
     remainingScore: 1
   - color: 5
     remainingScore: 1
-  numberOfInstrumentsAwailable: 3
+  numberOfInstrumentsAwailable: 4
   instruments: []
 --- !u!1 &824879625
 GameObject:

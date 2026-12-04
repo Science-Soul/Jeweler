@@ -1480,7 +1480,7 @@ MonoBehaviour:
     remainingScore: 12
   - color: 4
     remainingScore: 12
-  numberOfInstrumentsAwailable: 1
+  numberOfInstrumentsAwailable: 5
   instruments:
   - {fileID: 0}
   - {fileID: 0}
