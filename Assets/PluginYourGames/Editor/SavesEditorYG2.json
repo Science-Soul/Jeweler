@@ -1,4 +1,10 @@
 {
+    "stringKeys": [],
+    "stringValues": [],
+    "floatKeys": [],
+    "floatValues": [],
+    "intKeys": [],
+    "intValues": [],
     "intExample": 5,
     "strExample": "Hello!",
     "boolExample": [
@@ -7,7 +13,8 @@
         false,
         false
     ],
-    "idSave": 65,
+    "idSave": 67,
     "highestUnlockedLevelIndex": 55,
-    "highestUnlockedExtraLevelIndexDelta": 139
+    "highestUnlockedExtraLevelIndexDelta": 139,
+    "isFirstLevelCompleted": true
 }

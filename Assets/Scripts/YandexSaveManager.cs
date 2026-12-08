@@ -1,10 +1,12 @@
-namespace YG
+п»їnamespace YG
 {
     public partial class SavesYG
     {
-        // Ваши данные для сохранения
+        // Р’Р°С€Рё РґР°РЅРЅС‹Рµ РґР»СЏ СЃРѕС…СЂР°РЅРµРЅРёСЏ
         public int highestUnlockedLevelIndex = 1;
         public int highestUnlockedExtraLevelIndexDelta = 1;
+
+        public bool isFirstLevelCompleted = false;
     }
 }
 
