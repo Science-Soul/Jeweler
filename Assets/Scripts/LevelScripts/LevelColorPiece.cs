@@ -1,5 +1,7 @@
-using System.Linq;
+﻿using System.Linq;
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using YG;
 
 public class LevelColorPiece : Level
 {
@@ -55,6 +57,12 @@ public class LevelColorPiece : Level
             gameOver.SetActive(true);
             gameOver.GetComponent<GameOver>().SetGameLayersInvisible();
             grid.gameOver = true;
+
+            if (SceneManager.GetActiveScene().name == "level0")
+            {
+                YG2.saves.isFirstLevelCompleted = true;
+                YG2.SaveProgress();
+            }
         }
     }
 }

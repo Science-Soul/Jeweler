@@ -2,5 +2,6 @@ Authorization v1.023
 InterstitialAdv v1.02
 Leaderboards v1.01
 Localization v1.02
+RedefinePlayerPrefs v1.001
 Review v1.0
 Storage v1.021

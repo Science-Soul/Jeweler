@@ -1,4 +1,4 @@
-using System.Collections;
+п»їusing System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -17,7 +17,7 @@ public class LevelGridMenu : MonoBehaviour
 
     private void GenerateButtons()
     {
-        for (int i = 0; i < SceneUtility.GetBuildIndexByScenePath("Assets/Scenes/ExtraLevels/_ORDERED/1.1_StartExtraLevels.unity") - 1; i++)
+        for (int i = 2; i < SceneUtility.GetBuildIndexByScenePath("Assets/Scenes/ExtraLevels/_ORDERED/1.1_StartExtraLevels.unity") - 1; i++)
         {
             Button newButton = Instantiate(buttonPrefab);
             newButton.transform.SetParent(gridParent, false);
@@ -25,19 +25,19 @@ public class LevelGridMenu : MonoBehaviour
             TextMeshProUGUI buttonText = newButton.GetComponentInChildren<TextMeshProUGUI>();
             if (buttonText != null)
             {
-                if (i == 0)
+                if (i == 2)
                 {
-                    buttonText.text = "Пролог";
+                    buttonText.text = "РџСЂРѕР»РѕРі";
                     buttonText.fontSize = 70;
                 }
-                else if (i == 2)
+                else if (i == 4)
                 {
-                    buttonText.text = "Обучение";
+                    buttonText.text = "РћР±СѓС‡РµРЅРёРµ";
                     buttonText.fontSize = 70;
                 }
                 else
                 {
-                    buttonText.text = i.ToString();
+                    buttonText.text = (i - 2).ToString();
                 }
             }
 
