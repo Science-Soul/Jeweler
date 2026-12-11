@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using DG.Tweening;
 using UnityEngine;
@@ -24,7 +24,11 @@ public class AnvilFlashPiece : AnvilPiece
 
     public override void Activate()
     {
-        if (!isActivated && grid != null && grid.GetPiece(x, y) != null && grid.GetPiece(x, y).ColorComponent.Color == anvilColor)
+        if (!isActivated 
+            && grid != null 
+            && grid.GetPiece(x, y) != null 
+            && grid.GetPiece(x, y).ColorComponent != null 
+            && grid.GetPiece(x, y).ColorComponent.Color == anvilColor)
         {
             gameObject.tag = "AnvilActivated";
             spriteRend.sprite = anvilActivatedSprite;
@@ -39,7 +43,11 @@ public class AnvilFlashPiece : AnvilPiece
 
     public void Deactivate()
     {
-        if (isActivated && grid != null && grid.GetPiece(x, y) != null && grid.GetPiece(x, y).ColorComponent.Color != anvilColor)
+        if (isActivated 
+            && grid != null 
+            && grid.GetPiece(x, y) != null
+            && grid.GetPiece(x, y).ColorComponent != null
+            && grid.GetPiece(x, y).ColorComponent.Color != anvilColor)
         {
             gameObject.tag = "AnvilInitial";
             spriteRend.sprite = anvilSprite;
