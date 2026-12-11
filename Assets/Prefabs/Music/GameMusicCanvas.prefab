@@ -991,6 +991,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7026502830261624374}
   - component: {fileID: 7026502830261624375}
+  - component: {fileID: 6636940399301020289}
   m_Layer: 0
   m_Name: MusicGame
   m_TagString: Untagged
@@ -1023,7 +1024,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 3339767598540865598, guid: 0d40f45815427d14bae842011f99463a, type: 2}
-  m_audioClip: {fileID: 8300000, guid: 315aac001944e2a4a909fbb09d0dae3f, type: 3}
+  m_audioClip: {fileID: 0}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -1109,3 +1110,20 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &6636940399301020289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7026502830261624369}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df23c067edb663843a8c73e17f964919, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _playlist:
+  - {fileID: 8300000, guid: 315aac001944e2a4a909fbb09d0dae3f, type: 3}
+  - {fileID: 8300000, guid: 1a4e6cb6beaeaef4aacd00bdfde0450c, type: 3}
+  _delayBetweenTracks: 10
+  _shuffle: 0

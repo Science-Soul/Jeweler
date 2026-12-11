@@ -1598,7 +1598,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -5.0008545, y: -0.0017089844}
+  m_AnchoredPosition: {x: -5.0009766, y: -0.0017089844}
   m_SizeDelta: {x: 1819.9999, y: 1339.9998}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &663603925
@@ -5185,6 +5185,18 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1312750879}
     m_Modifications:
+    - target: {fileID: 3128585850089193911, guid: e5cad34531f5d2040a5fc7195480ca39, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115841053953129262, guid: e5cad34531f5d2040a5fc7195480ca39, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115841053953129262, guid: e5cad34531f5d2040a5fc7195480ca39, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7115841053984565993, guid: e5cad34531f5d2040a5fc7195480ca39, type: 3}
       propertyPath: m_Camera
       value: 
@@ -5283,6 +5295,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7115841053984566005, guid: e5cad34531f5d2040a5fc7195480ca39, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115841054892541585, guid: e5cad34531f5d2040a5fc7195480ca39, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
