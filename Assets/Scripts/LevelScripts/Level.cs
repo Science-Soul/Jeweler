@@ -7,6 +7,8 @@ using System;
 
 public class Level : MonoBehaviour
 {
+    protected bool isUpgragePurchased = false;
+    //protected int instrumentChargeCoefficientForUpgrade = 2;
     public GameObject gameOver;
     public const int MAX_TOTAL_COLLECTED_PIECES = Instrument.BASE_CHARGE * 5;
     [HideInInspector] public int currentTotalPiecesCollected;
@@ -125,10 +127,11 @@ public class Level : MonoBehaviour
         if (currentTotalPiecesCollected < MAX_TOTAL_COLLECTED_PIECES)
         {
             currentTotalPiecesCollected++;
+            if (isUpgragePurchased) currentTotalPiecesCollected++; // Если улучшение куплено, делаем двойное начисление очков.
 
             foreach (GameObject go in instruments)
             {
-                if (currentTotalPiecesCollected == go.GetComponent<Instrument>().INSTRUMENT_CHARGE)
+                if (currentTotalPiecesCollected >= go.GetComponent<Instrument>().INSTRUMENT_CHARGE)
                 {
                     go.SetActive(true);
                 }
