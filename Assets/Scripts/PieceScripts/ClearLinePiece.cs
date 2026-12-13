@@ -1,4 +1,4 @@
-using System.Collections;
+п»їusing System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -7,6 +7,8 @@ public class ClearLinePiece : ClearablePiece
     public bool isRow;
 
     public ParticleSystem RowVFX;
+
+    
 
     // Start is called before the first frame update
     void Start()
@@ -26,11 +28,11 @@ public class ClearLinePiece : ClearablePiece
 
         if (isRow)
         {
-            piece.GridRef.ClearRow(piece.Y);
+            piece.GridRef.ClearRow(piece.Y, piece.ColorComponent.Color);
         }
         else
         {
-            piece.GridRef.ClearColumn(piece.X);
+            piece.GridRef.ClearColumn(piece.X, piece.ColorComponent.Color);
         }
 
         InstantiateVFX();
@@ -40,7 +42,7 @@ public class ClearLinePiece : ClearablePiece
     {
         float offsetX = gameObject.GetComponent<BoxCollider2D>().size.x / 2f;
         float offsetY = -gameObject.GetComponent<BoxCollider2D>().size.y / 2f;
-        Vector3 offset = new Vector3((float)offsetX, (float)offsetY, 0); // Чтобы эффект появился не в углу, а в центре плитки
+        Vector3 offset = new Vector3((float)offsetX, (float)offsetY, 0); // Р§С‚РѕР±С‹ СЌС„С„РµРєС‚ РїРѕСЏРІРёР»СЃСЏ РЅРµ РІ СѓРіР»Сѓ, Р° РІ С†РµРЅС‚СЂРµ РїР»РёС‚РєРё
         Vector3 newPiecePosition = (Vector3)piece.GridRef.GetWorldPosition(piece.X, piece.Y);
         Instantiate(RowVFX, newPiecePosition + offset, RowVFX.transform.rotation);
     }

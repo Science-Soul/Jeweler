@@ -1,8 +1,8 @@
-﻿using System;
+﻿using DG.Tweening;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
-using DG.Tweening;
 using UnityEngine;
 using static ColorPiece;
 
@@ -852,18 +852,32 @@ public class Grid : MonoBehaviour
         }
     }
 
-    public void ClearRow(int row)
+    public void ClearRow(int row, ColorType color)
     {
         for (int x = 0; x < xDim; x++)
         {
+            // Сначала активируем наковальни в ряду
+            if (anvilPieces[x, row] != null && anvilPieces[x, row].AnvilColor == color)
+            {
+                anvilPieces[x, row].Activate();
+            }
+
+            // Потом удаляем фишки
             ClearPiece(x, row);
         }
     }
 
-    public void ClearColumn(int column)
+    public void ClearColumn(int column, ColorType color)
     {
         for (int y = 0; y < yDim; y++)
         {
+            // Сначала активируем наковальни в ряду
+            if (anvilPieces[column, y] != null && anvilPieces[column, y].AnvilColor == color)
+            {
+                anvilPieces[column, y].Activate();
+            }
+
+            // Потом удаляем фишки
             ClearPiece(column, y);
         }
     }
