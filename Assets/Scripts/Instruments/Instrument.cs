@@ -11,7 +11,7 @@ public class Instrument : MonoBehaviour
 
     protected AnvilPiece currentAnvilTarget;
     protected Level level;
-    public const int BASE_CHARGE = 30;
+    public const int BASE_CHARGE = 25;
     [SerializeField] private GameObject stand;
 
     [SerializeField] protected GameObject instrumentFrame;

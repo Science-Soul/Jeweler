@@ -907,7 +907,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   gameOver: {fileID: 1215196428}
   currentTotalPiecesCollected: 0
-  initialInstrumentCharge: 40
+  initialInstrumentCharge: 50
   grid: {fileID: 1855665324}
   hud: {fileID: 2258036827773899975}
   type: 4
