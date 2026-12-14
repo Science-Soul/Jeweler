@@ -474,6 +474,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 61f60f4abd6d030459071f2cd46c3eeb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isUpgragePurchased: 0
   gameOver: {fileID: 1215196428}
   currentTotalPiecesCollected: 0
   initialInstrumentCharge: 0
@@ -1212,6 +1213,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 596687378}
     m_Modifications:
+    - target: {fileID: 3093020683370062038, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4954767524830124115, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
       propertyPath: m_Name
       value: Instruments
