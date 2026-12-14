@@ -7,7 +7,7 @@ using System;
 
 public class Level : MonoBehaviour
 {
-    protected bool isUpgragePurchased = false;
+    public bool isUpgragePurchased = false;
     //protected int instrumentChargeCoefficientForUpgrade = 2;
     public GameObject gameOver;
     public const int MAX_TOTAL_COLLECTED_PIECES = Instrument.BASE_CHARGE * 5;

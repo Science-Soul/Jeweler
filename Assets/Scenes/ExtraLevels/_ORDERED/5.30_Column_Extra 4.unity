@@ -1570,6 +1570,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 61f60f4abd6d030459071f2cd46c3eeb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isUpgragePurchased: 0
   gameOver: {fileID: 464528517}
   currentTotalPiecesCollected: 0
   initialInstrumentCharge: 0
