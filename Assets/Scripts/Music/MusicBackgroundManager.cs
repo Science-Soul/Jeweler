@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using UnityEngine;
+using YG; // Пространство имен PluginYG 2.0
 
 [RequireComponent(typeof(AudioSource))]
 public class MusicBackgroundManager : MonoBehaviour
@@ -16,6 +17,7 @@ public class MusicBackgroundManager : MonoBehaviour
     private bool _isMusicStarted = false;
     private bool _isAdActive = false;
     private bool _isAppPaused = false;
+    private bool _isManuallyPaused = false;
 
     private void Awake()
     {
@@ -30,12 +32,26 @@ public class MusicBackgroundManager : MonoBehaviour
 
         _audioSource = GetComponent<AudioSource>();
         _audioSource.playOnAwake = false;
-        _audioSource.loop = false; // Обязательно отключаем loop, чтобы отслеживать конец трека
+        _audioSource.loop = false;
+    }
+
+    private void OnEnable()
+    {
+        // Подписываемся на открытие и закрытие любой рекламы (Interstitial и Rewarded)
+        YG2.onOpenAnyAdv += OnAdOpen;
+        YG2.onCloseAnyAdv += OnAdClose;
+    }
+
+    private void OnDisable()
+    {
+        // Обязательно отписываемся при уничтожении объекта
+        YG2.onOpenAnyAdv -= OnAdOpen;
+        YG2.onCloseAnyAdv -= OnAdClose;
     }
 
     private void Update()
     {
-        // Запуск плейлиста по первому касанию/клику (требование мобильного Safari)
+        // Запуск плейлиста по первому касанию/клику (требование браузеров)
         if (!_isMusicStarted && (Input.touchCount > 0 || Input.GetMouseButtonDown(0)))
         {
             if (_playlist != null && _playlist.Length > 0)
@@ -59,20 +75,23 @@ public class MusicBackgroundManager : MonoBehaviour
             _audioSource.clip = clip;
             _audioSource.Play();
 
-            // Ждем, пока трек доиграет. 
-            // Пока игра на паузе (свернута или идет реклама), _audioSource.isPlaying == false,
-            // но мы проверяем флаги паузы, чтобы корутина не переключила трек раньше времени.
-            while (_audioSource.isPlaying || _isAppPaused || _isAdActive)
+            // Если реклама или сворачивание случились в момент старта трека, сразу ставим на паузу
+            if (_isAppPaused || _isAdActive)
+            {
+                UpdateAudioState();
+            }
+
+            // Ждем окончания трека с учетом всех флагов паузы
+            while (_audioSource.isPlaying || _isManuallyPaused || _isAppPaused || _isAdActive)
             {
                 yield return null;
             }
 
-            // Пауза между треками (WaitForSeconds автоматически ставится на паузу при сворачивании, 
-            // но лучше отсчитывать таймер вручную с учетом рекламы)
+            // Пауза между треками
             float timer = 0f;
             while (timer < _delayBetweenTracks)
             {
-                if (!_isAppPaused && !_isAdActive)
+                if (!_isAppPaused && !_isAdActive && !_isManuallyPaused)
                 {
                     timer += Time.unscaledDeltaTime;
                 }
@@ -86,7 +105,7 @@ public class MusicBackgroundManager : MonoBehaviour
                 do
                 {
                     nextIndex = Random.Range(0, _playlist.Length);
-                } while (nextIndex == _currentTrackIndex); // Чтобы один трек не играл дважды подряд
+                } while (nextIndex == _currentTrackIndex);
 
                 _currentTrackIndex = nextIndex;
             }
@@ -95,6 +114,18 @@ public class MusicBackgroundManager : MonoBehaviour
                 _currentTrackIndex = (_currentTrackIndex + 1) % _playlist.Length;
             }
         }
+    }
+
+    private void OnAdOpen()
+    {
+        _isAdActive = true;
+        UpdateAudioState();
+    }
+
+    private void OnAdClose()
+    {
+        _isAdActive = false;
+        UpdateAudioState();
     }
 
     private void OnApplicationPause(bool pauseStatus)
@@ -111,13 +142,21 @@ public class MusicBackgroundManager : MonoBehaviour
 
     private void UpdateAudioState()
     {
-        AudioListener.pause = _isAppPaused || _isAdActive;
-    }
+        bool shouldPause = _isAppPaused || _isAdActive;
 
-    public void SetAdPause(bool isAdPlaying)
-    {
-        _isAdActive = isAdPlaying;
-        UpdateAudioState();
+        // Ставим на паузу конкретный AudioSource, а не только глобальный AudioListener
+        if (shouldPause && !_isManuallyPaused)
+        {
+            if (_audioSource.isPlaying)
+            {
+                _audioSource.Pause();
+            }
+            _isManuallyPaused = true;
+        }
+        else if (!shouldPause && _isManuallyPaused)
+        {
+            _isManuallyPaused = false;
+            _audioSource.UnPause();
+        }
     }
 }
-

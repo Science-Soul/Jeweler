@@ -1126,4 +1126,4 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 315aac001944e2a4a909fbb09d0dae3f, type: 3}
   - {fileID: 8300000, guid: 1a4e6cb6beaeaef4aacd00bdfde0450c, type: 3}
   _delayBetweenTracks: 10
-  _shuffle: 0
+  _shuffle: 1
