@@ -6,12 +6,10 @@ public class InstrumentBooster : MonoBehaviour
 {
     private Level level;
     private string levelTag = "Level";
-    private Button button;
 
     private void Awake()
     {
         level = GameObject.FindWithTag(levelTag).GetComponent<Level>();
-        button = GetComponent<Button>();
     }
 
     // Повесьте этот метод на кнопку "Получить Молот за рекламу"
@@ -34,7 +32,6 @@ public class InstrumentBooster : MonoBehaviour
 
         // 1. Ваша логика добавления заряда инструмента или применения способности
         level.isUpgragePurchased = true;
-        button.interactable = false;
 
         // 2. Сохраняем прогресс, если бустеры сохраняются в облаке
         // YG2.SaveProgress();
