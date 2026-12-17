@@ -1,6 +1,5 @@
 ﻿using System.Collections;
 using UnityEngine;
-using YG; // Пространство имен PluginYG 2.0
 
 [RequireComponent(typeof(AudioSource))]
 public class MusicBackgroundManager : MonoBehaviour
@@ -9,15 +8,12 @@ public class MusicBackgroundManager : MonoBehaviour
 
     [Header("Настройки плейлиста")]
     [SerializeField] private AudioClip[] _playlist;
-    [SerializeField] private float _delayBetweenTracks = 10.0f; // Пауза в секундах между треками
-    [SerializeField] private bool _shuffle = false; // Играть в случайном порядке?
+    [SerializeField] private float _delayBetweenTracks = 10.0f;
+    [SerializeField] private bool _shuffle = false;
 
     private AudioSource _audioSource;
     private int _currentTrackIndex = 0;
     private bool _isMusicStarted = false;
-    private bool _isAdActive = false;
-    private bool _isAppPaused = false;
-    private bool _isManuallyPaused = false;
 
     private void Awake()
     {
@@ -35,24 +31,14 @@ public class MusicBackgroundManager : MonoBehaviour
         _audioSource.loop = false;
     }
 
-    private void OnEnable()
-    {
-        // Подписываемся на открытие и закрытие любой рекламы (Interstitial и Rewarded)
-        YG2.onOpenAnyAdv += OnAdOpen;
-        YG2.onCloseAnyAdv += OnAdClose;
-    }
-
-    private void OnDisable()
-    {
-        // Обязательно отписываемся при уничтожении объекта
-        YG2.onOpenAnyAdv -= OnAdOpen;
-        YG2.onCloseAnyAdv -= OnAdClose;
-    }
-
     private void Update()
     {
-        // Запуск плейлиста по первому касанию/клику (требование браузеров)
-        if (!_isMusicStarted && (Input.touchCount > 0 || Input.GetMouseButtonDown(0)))
+        if (_isMusicStarted) return;
+
+        bool isTapEnded = Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Ended;
+        bool isClickEnded = Input.GetMouseButtonUp(0);
+
+        if (isTapEnded || isClickEnded)
         {
             if (_playlist != null && _playlist.Length > 0)
             {
@@ -72,91 +58,60 @@ public class MusicBackgroundManager : MonoBehaviour
         while (true)
         {
             AudioClip clip = _playlist[_currentTrackIndex];
+            if (clip == null)
+            {
+                SelectNextTrack();
+                yield return null;
+                continue;
+            }
+
             _audioSource.clip = clip;
             _audioSource.Play();
 
-            // Если реклама или сворачивание случились в момент старта трека, сразу ставим на паузу
-            if (_isAppPaused || _isAdActive)
-            {
-                UpdateAudioState();
-            }
+            float trackElapsed = 0f;
+            float trackDuration = clip.length;
 
-            // Ждем окончания трека с учетом всех флагов паузы
-            while (_audioSource.isPlaying || _isManuallyPaused || _isAppPaused || _isAdActive)
+            while (trackElapsed < trackDuration)
             {
-                yield return null;
-            }
-
-            // Пауза между треками
-            float timer = 0f;
-            while (timer < _delayBetweenTracks)
-            {
-                if (!_isAppPaused && !_isAdActive && !_isManuallyPaused)
+                // Не считаем время, если игра и звук на паузе от плагина
+                if (!AudioListener.pause && Time.timeScale > 0f)
                 {
-                    timer += Time.unscaledDeltaTime;
+                    if (_audioSource.isPlaying && _audioSource.time > 0f && _audioSource.time < trackDuration - 0.5f)
+                    {
+                        trackElapsed = _audioSource.time;
+                    }
+                    else
+                    {
+                        trackElapsed += Time.deltaTime;
+                    }
                 }
                 yield return null;
             }
 
-            // Выбираем следующий трек
-            if (_shuffle && _playlist.Length > 1)
-            {
-                int nextIndex;
-                do
-                {
-                    nextIndex = Random.Range(0, _playlist.Length);
-                } while (nextIndex == _currentTrackIndex);
+            _audioSource.Stop();
 
-                _currentTrackIndex = nextIndex;
-            }
-            else
-            {
-                _currentTrackIndex = (_currentTrackIndex + 1) % _playlist.Length;
-            }
+            // Пауза между треками (WaitForSeconds сам ставится на паузу при timeScale = 0)
+            yield return new WaitForSeconds(_delayBetweenTracks);
+
+            SelectNextTrack();
         }
     }
 
-    private void OnAdOpen()
+    private void SelectNextTrack()
     {
-        _isAdActive = true;
-        UpdateAudioState();
-    }
-
-    private void OnAdClose()
-    {
-        _isAdActive = false;
-        UpdateAudioState();
-    }
-
-    private void OnApplicationPause(bool pauseStatus)
-    {
-        _isAppPaused = pauseStatus;
-        UpdateAudioState();
-    }
-
-    private void OnApplicationFocus(bool hasFocus)
-    {
-        _isAppPaused = !hasFocus;
-        UpdateAudioState();
-    }
-
-    private void UpdateAudioState()
-    {
-        bool shouldPause = _isAppPaused || _isAdActive;
-
-        // Ставим на паузу конкретный AudioSource, а не только глобальный AudioListener
-        if (shouldPause && !_isManuallyPaused)
+        if (_shuffle && _playlist.Length > 1)
         {
-            if (_audioSource.isPlaying)
+            int nextIndex;
+            do
             {
-                _audioSource.Pause();
-            }
-            _isManuallyPaused = true;
+                nextIndex = Random.Range(0, _playlist.Length);
+            } while (nextIndex == _currentTrackIndex);
+
+            _currentTrackIndex = nextIndex;
         }
-        else if (!shouldPause && _isManuallyPaused)
+        else
         {
-            _isManuallyPaused = false;
-            _audioSource.UnPause();
+            _currentTrackIndex = (_currentTrackIndex + 1) % _playlist.Length;
         }
     }
 }
