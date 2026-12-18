@@ -1,9 +1,12 @@
+Ôªøusing System;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
+using UnityEditor.Rendering;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using YG;
 
 public class ExtraLevelsGridMenu : MonoBehaviour
 {
@@ -29,7 +32,11 @@ public class ExtraLevelsGridMenu : MonoBehaviour
             {
                 if (i == startExtraLevelsSceneIndex)
                 {
-                    buttonText.text = "Œ·Û˜ÂÌËÂ";
+                    if (YG2.lang == "ru")
+                        buttonText.text = "–û–±—É—á–µ–Ω–∏–µ";
+                    else
+                        buttonText.text = "Tutorial";
+
                     buttonText.fontSize = 70;
                 }
                 else

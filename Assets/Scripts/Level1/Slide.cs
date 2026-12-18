@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using DG.Tweening;
 using UnityEngine;
@@ -18,7 +18,7 @@ public class Slide : MonoBehaviour
         {
             c.alpha = 0;
             c.blocksRaycasts = false;
-            sequence.Append(c.DOFade(1, 1f).SetEase(Ease.Linear));
+            sequence.Append(c.DOFade(1, 0.5f).SetEase(Ease.Linear));
         }
     }
 

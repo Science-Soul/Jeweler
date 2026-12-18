@@ -4,6 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using YG;
 
 public class LevelGridMenu : MonoBehaviour
 {
@@ -27,12 +28,20 @@ public class LevelGridMenu : MonoBehaviour
             {
                 if (i == 2)
                 {
-                    buttonText.text = "Пролог";
+                    if (YG2.lang == "ru")
+                        buttonText.text = "Пролог";
+                    else
+                        buttonText.text = "Prologue";
+
                     buttonText.fontSize = 70;
                 }
                 else if (i == 4)
                 {
-                    buttonText.text = "Обучение";
+                    if (YG2.lang == "ru")
+                        buttonText.text = "Обучение";
+                    else
+                        buttonText.text = "Tutorial";
+
                     buttonText.fontSize = 70;
                 }
                 else

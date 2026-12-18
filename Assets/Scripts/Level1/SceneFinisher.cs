@@ -1,4 +1,4 @@
-using System;
+п»їusing System;
 using System.Collections;
 using System.Collections.Generic;
 using DG.Tweening;
@@ -28,7 +28,7 @@ public class SceneFinisher : MonoBehaviour
         if (sceneIndex == SceneManager.sceneCountInBuildSettings - 1)
         {
             SceneManager.LoadScene(0);
-            Debug.Log("Это была последняя сцена!");
+            Debug.Log("Р­С‚Рѕ Р±С‹Р»Р° РїРѕСЃР»РµРґРЅСЏСЏ СЃС†РµРЅР°!");
             yield break;
         }
 
@@ -58,7 +58,7 @@ public class SceneFinisher : MonoBehaviour
 
         while (!operation.isDone)
         {
-            // Прогресс загрузки от 0 до 0.9 (до фактической активации сцены)
+            // РџСЂРѕРіСЂРµСЃСЃ Р·Р°РіСЂСѓР·РєРё РѕС‚ 0 РґРѕ 0.9 (РґРѕ С„Р°РєС‚РёС‡РµСЃРєРѕР№ Р°РєС‚РёРІР°С†РёРё СЃС†РµРЅС‹)
             float progress = Mathf.Clamp01(operation.progress / 0.9f);
 
             if (progressBar != null)
@@ -68,7 +68,11 @@ public class SceneFinisher : MonoBehaviour
 
             if (progressText != null)
             {
-                progressText.text = $"Загрузка: {progress * 100f:F0}%";
+                if (YG2.lang == "ru")
+                    progressText.text = $"Р—Р°РіСЂСѓР·РєР°: {progress * 100f:F0}%";
+                else
+                    progressText.text = $"Loading: {progress * 100f:F0}%";
+
             }
 
             if (operation.progress >= 0.9f && !isFadeStarted)
@@ -77,11 +81,11 @@ public class SceneFinisher : MonoBehaviour
                 progressBarCanvasGroup.DOFade(1, 2f).SetUpdate(true);
                 endingCanvasGroup.DOFade(1, 2f).SetUpdate(true).OnComplete(() =>
                 {
-                    Debug.Log("Анимация завершена");
+                    Debug.Log("РђРЅРёРјР°С†РёСЏ Р·Р°РІРµСЂС€РµРЅР°");
                     operation.allowSceneActivation = true;
                 });
             }
-            // Ждем следующего кадра
+            // Р–РґРµРј СЃР»РµРґСѓСЋС‰РµРіРѕ РєР°РґСЂР°
             yield return null;
         }
     }

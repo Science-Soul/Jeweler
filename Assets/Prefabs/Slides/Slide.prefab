@@ -179,6 +179,7 @@ GameObject:
   - component: {fileID: 2987781664783359613}
   - component: {fileID: 8818433913350051155}
   - component: {fileID: 885527694774011133}
+  - component: {fileID: 9054332708636041379}
   m_Layer: 5
   m_Name: 4
   m_TagString: Untagged
@@ -322,6 +323,182 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &9054332708636041379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7015411719120337593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 8818433913350051155}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u042D\u0442\u043E\u0442 \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442
+    \u0431\u044B\u043B \u043F\u0440\u0438\u0437\u0432\u0430\u043D \u043D\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u044C
+    \u0441\u0432\u0435\u0442 \u043C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u0438\u043C\u0438
+    \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430\u043C\u0438. \u0421 \u0435\u0433\u043E
+    \u043F\u043E\u043C\u043E\u0449\u044C\u044E \u0414\u0440\u0435\u0432\u043D\u0438\u0435
+    \u043E\u0442\u043F\u0440\u0430\u0432\u0438\u043B\u0438\u0441\u044C \u0432 \u043F\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u0435
+    \u043F\u043E \u0412\u0441\u0435\u043B\u0435\u043D\u043D\u043E\u0439 \u0432 \u043F\u043E\u0438\u0441\u043A\u0430\u0445
+    \u043D\u043E\u0432\u044B\u0445 \u0437\u043D\u0430\u043D\u0438\u0439."
+  en: This artifact was intended to imbue light with magical properties. With its
+    help, the Ancients set out on a journey across the universe in search of new
+    knowledge.
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1 &8716093404418202387
 GameObject:
   m_ObjectHideFlags: 0
@@ -405,6 +582,15 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 5933078778653184887}
     m_Modifications:
+    - target: {fileID: 2096266570753963378, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+      propertyPath: en
+      value: In ancient times, the Ancients created an artifact that contained primordial
+        magic.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2096266570753963378, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+      propertyPath: textMPComponent
+      value: 
+      objectReference: {fileID: 5552345025621344660}
     - target: {fileID: 5846215786271189018, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
       propertyPath: m_Name
       value: 2
@@ -495,6 +681,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+--- !u!114 &5552345025621344660 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5846215786271189016, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+  m_PrefabInstance: {fileID: 2030008709394524556}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!224 &5552345025621344663 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 5846215786271189019, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}

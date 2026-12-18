@@ -52,7 +52,8 @@ MonoBehaviour:
     fonts:
       defaultFont: []
       ru: []
-      en: []
+      en:
+      - {fileID: 12800000, guid: d6ccaa230c19c8c47907df1d01b84cb8, type: 3}
       tr: []
       az: []
       be: []
@@ -322,7 +323,7 @@ MonoBehaviour:
     buildNumber: 84
   Simulation:
     device: 0
-    language: ru
+    language: en
     enableInterAdv: 1
     advIntervalSimulation: 60
     durationAdv: 0.5

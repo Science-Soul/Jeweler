@@ -151,6 +151,7 @@ GameObject:
   - component: {fileID: 6482310572676379370}
   - component: {fileID: 6290974267135043118}
   - component: {fileID: 2625495729963606321}
+  - component: {fileID: 827479374778777513}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -277,6 +278,175 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &827479374778777513
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551585056623809616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 2625495729963606321}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0443\u0439, \u041B\u0435\u043E\u0440\u0430\u043D!
+    \u0420\u0430\u0434 \u0442\u0435\u0431\u044F \u0432\u0438\u0434\u0435\u0442\u044C.
+    \u041A\u0430\u043A\u0438\u043C\u0438 \u0441\u0443\u0434\u044C\u0431\u0430\u043C\u0438?"
+  en: Hello, Leoran! Nice to see you. What brings you here?
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1 &8884506365971744865
 GameObject:
   m_ObjectHideFlags: 0
@@ -459,6 +629,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3270933965570089492, guid: 14eda91b520ba1f44943d79c4be430b9, type: 3}
+      propertyPath: en
+      value: Brian
+      objectReference: {fileID: 0}
+    - target: {fileID: 3270933965570089492, guid: 14eda91b520ba1f44943d79c4be430b9, type: 3}
+      propertyPath: textMPComponent
+      value: 
+      objectReference: {fileID: 5897347693999540781}
     - target: {fileID: 6545774094604065875, guid: 14eda91b520ba1f44943d79c4be430b9, type: 3}
       propertyPath: m_Name
       value: Bryan Name
@@ -474,3 +652,14 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3067206850122581982, guid: 14eda91b520ba1f44943d79c4be430b9, type: 3}
   m_PrefabInstance: {fileID: 3785151189011440806}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &5897347693999540781 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7300361972051308171, guid: 14eda91b520ba1f44943d79c4be430b9, type: 3}
+  m_PrefabInstance: {fileID: 3785151189011440806}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

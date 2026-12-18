@@ -242,6 +242,19 @@ PrefabInstance:
         \u0438 \u043F\u043E\u0431\u0435\u0441\u0435\u0434\u043E\u0432\u0430\u0442\u044C
         \u0441 \u043D\u0438\u043C \u043D\u0430\u0441\u0447\u0435\u0442 \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u043E\u0432."
       objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: en
+      value: How wonderful! Then first you need to visit the blacksmith and talk
+        to him about the tools.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: ru
+      value: "\u041A\u0430\u043A \u0437\u0434\u043E\u0440\u043E\u0432\u043E! \u0422\u043E\u0433\u0434\u0430
+        \u0434\u043B\u044F \u043D\u0430\u0447\u0430\u043B\u0430 \u043D\u0443\u0436\u043D\u043E
+        \u043D\u0430\u0432\u0435\u0434\u0430\u0442\u044C\u0441\u044F \u043A \u043A\u0443\u0437\u043D\u0435\u0446\u0443
+        \u0438 \u043F\u043E\u0431\u0435\u0441\u0435\u0434\u043E\u0432\u0430\u0442\u044C
+        \u0441 \u043D\u0438\u043C \u043D\u0430\u0441\u0447\u0435\u0442 \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u043E\u0432."
+      objectReference: {fileID: 0}
     - target: {fileID: 4087087990504097927, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -577,6 +590,29 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 28
       objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: en
+      value: Absolutely right! That's why the king sent me to you. He asks for your
+        help in finding the artifact and restoring it. Lord Armand has surely taught
+        you everything necessary, even if he didn't explicitly tell you what it was
+        actually for.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u0421\u043E\u0432\u0435\u0440\u0448\u0435\u043D\u043D\u043E \u0432\u0435\u0440\u043D\u043E!
+        \u041F\u043E\u044D\u0442\u043E\u043C\u0443 \u043A\u043E\u0440\u043E\u043B\u044C
+        \u0438 \u043D\u0430\u043F\u0440\u0430\u0432\u0438\u043B \u043C\u0435\u043D\u044F
+        \u043A \u0432\u0430\u043C. \u041E\u043D \u043F\u0440\u043E\u0441\u0438\u0442
+        \u0432\u0430\u0441 \u043F\u043E\u043C\u043E\u0447\u044C \u043D\u0430\u0439\u0442\u0438
+        \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442 \u0438 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C
+        \u0435\u0433\u043E. \u0413\u043E\u0441\u043F\u043E\u0434\u0438\u043D \u0410\u0440\u043C\u0430\u043D\u0434
+        \u043D\u0430\u0432\u0435\u0440\u043D\u044F\u043A\u0430 \u043D\u0430\u0443\u0447\u0438\u043B
+        \u0432\u0430\u0441 \u0432\u0441\u0435\u043C\u0443 \u043D\u0435\u043E\u0431\u0445\u043E\u0434\u0438\u043C\u043E\u043C\u0443,
+        \u0445\u043E\u0442\u044C \u0438 \u043D\u0435 \u0433\u043E\u0432\u043E\u0440\u0438\u043B
+        \u0432\u0430\u043C \u0432 \u044F\u0432\u043D\u043E\u043C \u0432\u0438\u0434\u0435,
+        \u0434\u043B\u044F \u0447\u0435\u0433\u043E \u043D\u0430 \u0441\u0430\u043C\u043E\u043C
+        \u0434\u0435\u043B\u0435 \u044D\u0442\u043E \u043D\u0443\u0436\u043D\u043E."
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
 --- !u!224 &105575128 stripped
@@ -601,6 +637,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 2063245640}
     m_Modifications:
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: en
+      value: Continue
+      objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
       value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
@@ -1014,6 +1054,27 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: fd1deed26ab2b894ca7911bec0f44462, type: 3}
     - target: {fileID: 1308481226765700760, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
       propertyPath: m_text
+      value: "\u0414\u0430. \u041E\u043D \u043E\u0441\u0442\u0430\u0432\u0438\u043B
+        \u043C\u043D\u0435 \u0441\u0432\u043E\u044E \u043D\u0430\u043A\u043E\u0432\u0430\u043B\u044C\u043D\u044E,
+        \u0438 \u044F \u0443\u0436\u0435 \u043D\u0435\u043C\u043D\u043E\u0433\u043E
+        \u043E\u0441\u0432\u043E\u0438\u043B \u0435\u0435 \u043C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u0438\u0435
+        \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430. \u0410 \u0432\u043E\u0442
+        \u043D\u0430\u0441\u0447\u0435\u0442 \u0434\u0440\u0443\u0433\u0438\u0445
+        \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u043E\u0432...
+        \u042F \u043D\u0435 \u043F\u043E\u043D\u044F\u043B, \u043A\u0430\u043A \u043E\u043D\u0438
+        \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0442. \u0412\u043E\u0437\u043C\u043E\u0436\u043D\u043E,
+        \u043E\u043D\u0438 \u0441\u043B\u043E\u043C\u0430\u043D\u044B. \u041D\u0443\u0436\u043D\u043E
+        \u043F\u043E\u0441\u043E\u0432\u0435\u0442\u043E\u0432\u0430\u0442\u044C\u0441\u044F
+        \u0441 \u043A\u0443\u0437\u043D\u0435\u0446\u043E\u043C."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: en
+      value: Yes. He left me his anvil, and I've already mastered its magical properties
+        a little. As for the other tools... I don't understand how they work. Perhaps
+        they're broken. I need to consult a blacksmith.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: ru
       value: "\u0414\u0430. \u041E\u043D \u043E\u0441\u0442\u0430\u0432\u0438\u043B
         \u043C\u043D\u0435 \u0441\u0432\u043E\u044E \u043D\u0430\u043A\u043E\u0432\u0430\u043B\u044C\u043D\u044E,
         \u0438 \u044F \u0443\u0436\u0435 \u043D\u0435\u043C\u043D\u043E\u0433\u043E
@@ -1670,6 +1731,16 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 28
       objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: en
+      value: Thank you for your understanding, Mr. Leoran. I wish you good luck!
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u0421\u043F\u0430\u0441\u0438\u0431\u043E \u0437\u0430 \u043F\u043E\u043D\u0438\u043C\u0430\u043D\u0438\u0435,
+        \u0433\u043E\u0441\u043F\u043E\u0434\u0438\u043D \u041B\u0435\u043E\u0440\u0430\u043D.
+        \u0416\u0435\u043B\u0430\u044E \u0432\u0430\u043C \u0443\u0434\u0430\u0447\u0438!"
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
 --- !u!224 &706065923 stripped
@@ -1846,6 +1917,7 @@ GameObject:
   - component: {fileID: 876320118}
   - component: {fileID: 876320120}
   - component: {fileID: 876320119}
+  - component: {fileID: 876320121}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1970,6 +2042,173 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 876320117}
   m_CullTransparentMesh: 1
+--- !u!114 &876320121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 876320117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 876320119}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u041F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u0442\u044C"
+  en: Skip
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1 &1031401339
 GameObject:
   m_ObjectHideFlags: 0
@@ -2133,6 +2372,7 @@ GameObject:
   - component: {fileID: 1111147878}
   - component: {fileID: 1111147880}
   - component: {fileID: 1111147879}
+  - component: {fileID: 1111147881}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2257,6 +2497,173 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1111147877}
   m_CullTransparentMesh: 1
+--- !u!114 &1111147881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1111147877}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 1111147879}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0413\u043B\u0430\u0432\u0430 1"
+  en: Chapter 1
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1001 &1142448237
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2366,6 +2773,16 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: fd1deed26ab2b894ca7911bec0f44462, type: 3}
     - target: {fileID: 1308481226765700760, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
       propertyPath: m_text
+      value: "\u0414\u0430, \u044F \u0432\u0441\u0435 \u044D\u0442\u043E \u043F\u043E\u043D\u0438\u043C\u0430\u044E.
+        \u0410 \u043F\u043E\u0447\u0435\u043C\u0443 \u0432\u044B \u043F\u0440\u0438\u0448\u043B\u0438
+        \u0438\u043C\u0435\u043D\u043D\u043E \u043A\u043E \u043C\u043D\u0435?"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: en
+      value: Yes, I understand all that. Why did you come to me?
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: ru
       value: "\u0414\u0430, \u044F \u0432\u0441\u0435 \u044D\u0442\u043E \u043F\u043E\u043D\u0438\u043C\u0430\u044E.
         \u0410 \u043F\u043E\u0447\u0435\u043C\u0443 \u0432\u044B \u043F\u0440\u0438\u0448\u043B\u0438
         \u0438\u043C\u0435\u043D\u043D\u043E \u043A\u043E \u043C\u043D\u0435?"
@@ -2618,6 +3035,25 @@ PrefabInstance:
         \u0438\u043C\u0435\u044E \u043D\u0438 \u043E \u043A\u0430\u043A\u043E\u043C
         \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0435."
       objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: en
+      value: Wow... I thought I was just a regular jeweler, just a craftsman making
+        custom jewelry... And yet. What can I do? I don't even have a clue about
+        any artifact.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: ru
+      value: "\u0412\u043E\u0442 \u044D\u0442\u043E \u0434\u0430... \u042F-\u0442\u043E
+        \u0434\u0443\u043C\u0430\u043B, \u0447\u0442\u043E \u044F \u043E\u0431\u044B\u0447\u043D\u044B\u0439
+        \u044E\u0432\u0435\u043B\u0438\u0440, \u043F\u0440\u043E\u0441\u0442\u043E
+        \u0440\u0435\u043C\u0435\u0441\u043B\u0435\u043D\u043D\u0438\u043A, \u0434\u0435\u043B\u0430\u044E\u0449\u0438\u0439
+        \u0443\u043A\u0440\u0430\u0448\u0435\u043D\u0438\u044F \u043D\u0430 \u0437\u0430\u043A\u0430\u0437...
+        \u0418 \u0432\u0441\u0435-\u0442\u0430\u043A\u0438. \u0427\u0442\u043E \u044F
+        \u043C\u043E\u0433\u0443 \u0441\u0434\u0435\u043B\u0430\u0442\u044C? \u042F
+        \u0434\u0430\u0436\u0435 \u043F\u043E\u043D\u044F\u0442\u0438\u044F \u043D\u0435
+        \u0438\u043C\u0435\u044E \u043D\u0438 \u043E \u043A\u0430\u043A\u043E\u043C
+        \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0435."
+      objectReference: {fileID: 0}
     - target: {fileID: 4087087990504097927, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2800,6 +3236,33 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 28
       objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: en
+      value: Very good! We've dug into ancient records and discovered that your teacher
+        was one of the Lightsmiths. This ancient guild was formed to maintain a certain
+        artifact that fed light with magic. Unfortunately, the guild disintegrated
+        in the last century, and not a single member remains alive today.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u041E\u0447\u0435\u043D\u044C \u0445\u043E\u0440\u043E\u0448\u043E!
+        \u041C\u044B \u043F\u043E\u0434\u043D\u044F\u043B\u0438 \u0441\u0442\u0430\u0440\u044B\u0435
+        \u043B\u0435\u0442\u043E\u043F\u0438\u0441\u0438 \u0438 \u0432\u044B\u044F\u0441\u043D\u0438\u043B\u0438,
+        \u0447\u0442\u043E \u0432\u0430\u0448 \u0443\u0447\u0438\u0442\u0435\u043B\u044C
+        \u0431\u044B\u043B \u043E\u0434\u043D\u0438\u043C \u0438\u0437 \u041A\u0443\u0437\u043D\u0435\u0446\u043E\u0432
+        \u0441\u0432\u0435\u0442\u0430. \u042D\u0442\u043E \u0434\u0440\u0435\u0432\u043D\u044F\u044F
+        \u0433\u0438\u043B\u044C\u0434\u0438\u044F, \u043A\u043E\u0442\u043E\u0440\u0430\u044F
+        \u0431\u044B\u043B\u0430 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0430
+        \u0441 \u0446\u0435\u043B\u044C\u044E \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0442\u044C
+        \u043D\u0435\u043A\u0438\u0439 \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442,
+        \u043F\u0438\u0442\u0430\u0432\u0448\u0438\u0439 \u0441\u0432\u0435\u0442
+        \u043C\u0430\u0433\u0438\u0435\u0439. \u041A \u0441\u043E\u0436\u0430\u043B\u0435\u043D\u0438\u044E,
+        \u0433\u0438\u043B\u044C\u0434\u0438\u044F \u0440\u0430\u0441\u043F\u0430\u043B\u0430\u0441\u044C
+        \u0432 \u043F\u0440\u043E\u0448\u043B\u043E\u043C \u0432\u0435\u043A\u0435,
+        \u0438 \u0441\u0435\u0439\u0447\u0430\u0441 \u0432 \u0436\u0438\u0432\u044B\u0445
+        \u043D\u0435 \u043E\u0441\u0442\u0430\u043B\u043E\u0441\u044C \u043D\u0438
+        \u043E\u0434\u043D\u043E\u0433\u043E \u0435\u0435 \u043F\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u0442\u0435\u043B\u044F."
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
 --- !u!224 &1287728833 stripped
@@ -2823,6 +3286,7 @@ GameObject:
   - component: {fileID: 1428269228}
   - component: {fileID: 1428269230}
   - component: {fileID: 1428269229}
+  - component: {fileID: 1428269231}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2947,6 +3411,173 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1428269227}
   m_CullTransparentMesh: 1
+--- !u!114 &1428269231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1428269227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 1428269229}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u041D\u0430\u0447\u0430\u0442\u044C \u0433\u043B\u0430\u0432\u0443"
+  en: Start chapter
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1001 &1446831197
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3060,6 +3691,16 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: fd1deed26ab2b894ca7911bec0f44462, type: 3}
     - target: {fileID: 1308481226765700760, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
       propertyPath: m_text
+      value: "\u0412\u044B \u0445\u043E\u0442\u0438\u0442\u0435 \u0441\u043A\u0430\u0437\u0430\u0442\u044C,
+        \u0447\u0442\u043E \u044F \u0431\u044B\u043B \u0443\u0447\u0435\u043D\u0438\u043A\u043E\u043C
+        \u041A\u0443\u0437\u043D\u0435\u0446\u0430 \u0441\u0432\u0435\u0442\u0430?"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: en
+      value: Are you saying that I was the Lightsmith's apprentice?
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: ru
       value: "\u0412\u044B \u0445\u043E\u0442\u0438\u0442\u0435 \u0441\u043A\u0430\u0437\u0430\u0442\u044C,
         \u0447\u0442\u043E \u044F \u0431\u044B\u043B \u0443\u0447\u0435\u043D\u0438\u043A\u043E\u043C
         \u041A\u0443\u0437\u043D\u0435\u0446\u0430 \u0441\u0432\u0435\u0442\u0430?"
@@ -3315,6 +3956,21 @@ PrefabInstance:
         \u0435\u0433\u043E \u0438 \u043F\u043E\u043F\u0440\u043E\u0441\u0438\u0442\u044C
         \u043F\u043E\u043C\u043E\u0447\u044C."
       objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: en
+      value: I've heard of him. I think his name is Barthold. He lives on the outskirts
+        of town. I'll try to visit him and ask for help.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281648281985456895, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
+      propertyPath: ru
+      value: "\u042F \u0441\u043B\u044B\u0448\u0430\u043B \u043F\u0440\u043E \u043D\u0435\u0433\u043E.
+        \u041A\u0430\u0436\u0435\u0442\u0441\u044F, \u0435\u0433\u043E \u0437\u043E\u0432\u0443\u0442
+        \u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434. \u041E\u043D \u0436\u0438\u0432\u0435\u0442
+        \u043D\u0430 \u043E\u043A\u0440\u0430\u0438\u043D\u0435 \u0433\u043E\u0440\u043E\u0434\u0430.
+        \u042F \u043F\u043E\u043F\u0440\u043E\u0431\u0443\u044E \u043D\u0430\u0432\u0435\u0441\u0442\u0438\u0442\u044C
+        \u0435\u0433\u043E \u0438 \u043F\u043E\u043F\u0440\u043E\u0441\u0438\u0442\u044C
+        \u043F\u043E\u043C\u043E\u0447\u044C."
+      objectReference: {fileID: 0}
     - target: {fileID: 4087087990504097927, guid: 04f64a9ba764bb94caf553bf83cc23fe, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -3505,6 +4161,24 @@ PrefabInstance:
     - target: {fileID: 2591974943907499418, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 28
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: en
+      value: There's a prominent mage in our city who owns a vast library. It would
+        be a good idea to start your search there. We've warned him you're coming.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u0412 \u043D\u0430\u0448\u0435\u043C \u0433\u043E\u0440\u043E\u0434\u0435
+        \u0436\u0438\u0432\u0435\u0442 \u0432\u044B\u0434\u0430\u044E\u0449\u0438\u0439\u0441\u044F
+        \u043C\u0430\u0433, \u0443 \u043A\u043E\u0442\u043E\u0440\u043E\u0433\u043E
+        \u0435\u0441\u0442\u044C \u043E\u0433\u0440\u043E\u043C\u043D\u0430\u044F
+        \u0431\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430. \u0411\u0443\u0434\u0435\u0442
+        \u0446\u0435\u043B\u0435\u0441\u043E\u043E\u0431\u0440\u0430\u0437\u043D\u043E
+        \u043D\u0430\u0447\u0430\u0442\u044C \u043F\u043E\u0438\u0441\u043A\u0438
+        \u0441 \u043D\u0435\u0433\u043E. \u041C\u044B \u043F\u0440\u0435\u0434\u0443\u043F\u0440\u0435\u0434\u0438\u043B\u0438
+        \u0435\u0433\u043E \u043E \u0442\u043E\u043C, \u0447\u0442\u043E \u0432\u044B
+        \u043F\u0440\u0438\u0434\u0435\u0442\u0435."
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
@@ -3728,6 +4402,7 @@ GameObject:
   - component: {fileID: 1719373047}
   - component: {fileID: 1719373049}
   - component: {fileID: 1719373048}
+  - component: {fileID: 1719373050}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3852,6 +4527,174 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1719373046}
   m_CullTransparentMesh: 1
+--- !u!114 &1719373050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1719373046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 1719373048}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 0
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en:
+      - {fileID: 12800000, guid: d6ccaa230c19c8c47907df1d01b84cb8, type: 3}
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0414\u0430, \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u043E\u0441\u044C!"
+  en: Yes, it worked!
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1001 &1771826955
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3986,6 +4829,24 @@ PrefabInstance:
     - target: {fileID: 2591974943907499418, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 28
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: en
+      value: The fact is, you are the only apprentice of the venerable Mr. Armand,
+        who passed away not long ago. We know that he bequeathed his instruments
+        to you.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u0414\u0435\u043B\u043E \u0432 \u0442\u043E\u043C, \u0447\u0442\u043E
+        \u0432\u044B \u044F\u0432\u043B\u044F\u0435\u0442\u0435\u0441\u044C \u0435\u0434\u0438\u043D\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u043C
+        \u0443\u0447\u0435\u043D\u0438\u043A\u043E\u043C \u0434\u043E\u0441\u0442\u043E\u043F\u043E\u0447\u0442\u0435\u043D\u043D\u043E\u0433\u043E
+        \u0433\u043E\u0441\u043F\u043E\u0434\u0438\u043D\u0430 \u0410\u0440\u043C\u0430\u043D\u0434\u0430,
+        \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u0441\u043A\u043E\u043D\u0447\u0430\u043B\u0441\u044F
+        \u043D\u0435 \u0442\u0430\u043A \u0434\u0430\u0432\u043D\u043E. \u041D\u0430\u043C
+        \u0438\u0437\u0432\u0435\u0441\u0442\u043D\u043E, \u0447\u0442\u043E \u043E\u043D
+        \u0437\u0430\u0432\u0435\u0449\u0430\u043B \u0432\u0430\u043C \u0441\u0432\u043E\u0438
+        \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u044B."
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
@@ -4480,6 +5341,21 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 28
       objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: en
+      value: Very good! And one more thing. You don't have to worry about acquiring
+        resources. His Majesty will cover all expenses.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u041E\u0447\u0435\u043D\u044C \u0445\u043E\u0440\u043E\u0448\u043E!
+        \u0418 \u0432\u043E\u0442 \u0435\u0449\u0435. \u041E \u043F\u0440\u0438\u043E\u0431\u0440\u0435\u0442\u0435\u043D\u0438\u0438
+        \u0440\u0435\u0441\u0443\u0440\u0441\u043E\u0432 \u043C\u043E\u0436\u0435\u0442\u0435
+        \u043D\u0435 \u0431\u0435\u0441\u043F\u043E\u043A\u043E\u0438\u0442\u044C\u0441\u044F.
+        \u0415\u0433\u043E \u0412\u0435\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E
+        \u0431\u0435\u0440\u0435\u0442 \u0432\u0441\u0435 \u0440\u0430\u0441\u0445\u043E\u0434\u044B
+        \u043D\u0430 \u0441\u0435\u0431\u044F."
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
 --- !u!224 &1949739419 stripped
@@ -4498,6 +5374,7 @@ GameObject:
   - component: {fileID: 2028538963}
   - component: {fileID: 2028538965}
   - component: {fileID: 2028538964}
+  - component: {fileID: 2028538966}
   m_Layer: 0
   m_Name: Text (TMP) (1)
   m_TagString: Untagged
@@ -4622,6 +5499,173 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2028538962}
   m_CullTransparentMesh: 1
+--- !u!114 &2028538966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2028538962}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 2028538964}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0420\u0443\u0431\u0438\u043D"
+  en: Ruby
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1 &2055448450 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 677900715752252495, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
@@ -4949,6 +5993,42 @@ PrefabInstance:
     - target: {fileID: 2591974943907499418, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 344
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: en
+      value: Hello, Mr. Leoran! I have arrived at the behest of His Majesty King
+        William. As you know, our precious stones have begun to fade. The light has
+        begun to lose its magical properties, and this is already bearing fruit.
+        Our machines have stopped working, so we cannot harvest as effectively as
+        before. Doctors have found it more difficult to treat people, so epidemics
+        frequently break out across the country. And that's far from all.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439\u0442\u0435,
+        \u0433\u043E\u0441\u043F\u043E\u0434\u0438\u043D \u041B\u0435\u043E\u0440\u0430\u043D!
+        \u042F \u043F\u0440\u0438\u0431\u044B\u043B \u043F\u043E \u0443\u043A\u0430\u0437\u0430\u043D\u0438\u044E
+        \u0415\u0433\u043E \u0412\u0435\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u0430
+        \u043A\u043E\u0440\u043E\u043B\u044F \u0412\u0438\u043B\u044C\u0433\u0435\u043B\u044C\u043C\u0430.
+        \u041A\u0430\u043A \u0432\u0430\u043C \u0438\u0437\u0432\u0435\u0441\u0442\u043D\u043E,
+        \u043D\u0430\u0448\u0438 \u0434\u0440\u0430\u0433\u043E\u0446\u0435\u043D\u043D\u044B\u0435
+        \u043A\u0430\u043C\u043D\u0438 \u043D\u0430\u0447\u0430\u043B\u0438 \u0442\u0443\u0441\u043A\u043D\u0435\u0442\u044C.
+        \u0421\u0432\u0435\u0442 \u0441\u0442\u0430\u043B \u0442\u0435\u0440\u044F\u0442\u044C
+        \u0441\u0432\u043E\u0438 \u043C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u0438\u0435
+        \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430, \u0438 \u044D\u0442\u043E
+        \u0443\u0436\u0435 \u043F\u0440\u0438\u043D\u043E\u0441\u0438\u0442 \u0441\u0432\u043E\u0438
+        \u043F\u043B\u043E\u0434\u044B. \u041D\u0430\u0448\u0438 \u043C\u0430\u0448\u0438\u043D\u044B
+        \u043F\u0435\u0440\u0435\u0441\u0442\u0430\u043B\u0438 \u0440\u0430\u0431\u043E\u0442\u0430\u0442\u044C,
+        \u043F\u043E\u044D\u0442\u043E\u043C\u0443 \u043C\u044B \u043D\u0435 \u043C\u043E\u0436\u0435\u043C
+        \u0441\u043E\u0431\u0438\u0440\u0430\u0442\u044C \u0443\u0440\u043E\u0436\u0430\u0439
+        \u0442\u0430\u043A \u0436\u0435 \u044D\u0444\u0444\u0435\u043A\u0442\u0438\u0432\u043D\u043E,
+        \u043A\u0430\u043A \u0440\u0430\u043D\u044C\u0448\u0435. \u0412\u0440\u0430\u0447\u0430\u043C
+        \u0441\u0442\u0430\u043B\u043E \u0441\u043B\u043E\u0436\u043D\u0435\u0435
+        \u043B\u0435\u0447\u0438\u0442\u044C \u043B\u044E\u0434\u0435\u0439, \u043F\u043E\u044D\u0442\u043E\u043C\u0443
+        \u0432 \u0433\u043E\u0441\u0443\u0434\u0430\u0440\u0441\u0442\u0432\u0435
+        \u0447\u0430\u0441\u0442\u043E \u0432\u0441\u043F\u044B\u0445\u0438\u0432\u0430\u044E\u0442
+        \u044D\u043F\u0438\u0434\u0435\u043C\u0438\u0438. \u0418 \u044D\u0442\u043E
+        \u0434\u0430\u043B\u0435\u043A\u043E \u043D\u0435 \u0432\u0441\u0435."
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}

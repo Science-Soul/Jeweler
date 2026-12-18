@@ -371,6 +371,7 @@ GameObject:
   - component: {fileID: 166743723}
   - component: {fileID: 166743725}
   - component: {fileID: 166743724}
+  - component: {fileID: 166743726}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -497,6 +498,175 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 166743722}
   m_CullTransparentMesh: 1
+--- !u!114 &166743726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 166743722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 166743724}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0425\u043E\u0440\u043E\u0448\u043E, \u044F \u043D\u0435 \u043F\u0440\u043E\u0442\u0438\u0432.
+    \u0412\u044B \u0433\u043E\u0442\u043E\u0432\u044B \u043E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C\u0441\u044F
+    \u043F\u0440\u044F\u043C\u043E \u0441\u0435\u0439\u0447\u0430\u0441?"
+  en: Okay, I don't mind. Are you ready to go right now?
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1001 &291048605
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -504,6 +674,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 2063245640}
     m_Modifications:
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: en
+      value: Continue
+      objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
       value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
@@ -764,6 +938,15 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 642380545651151106, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
+      objectReference: {fileID: 0}
+    - target: {fileID: 994971935416192131, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: So you're trying to restore an ancient artifact that powers the light
+        with magic?
+      objectReference: {fileID: 0}
     - target: {fileID: 1089423395009574088, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -924,6 +1107,10 @@ PrefabInstance:
       propertyPath: m_text
       value: "\u041A\u0430\u0442\u0435\u0440\u0438\u043D\u0430"
       objectReference: {fileID: 0}
+    - target: {fileID: 6637645498422052169, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
 --- !u!224 &341149102 stripped
@@ -976,6 +1163,7 @@ GameObject:
   - component: {fileID: 403576198}
   - component: {fileID: 403576200}
   - component: {fileID: 403576199}
+  - component: {fileID: 403576201}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1108,6 +1296,183 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 403576197}
   m_CullTransparentMesh: 1
+--- !u!114 &403576201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 403576197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 403576199}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0412\u043E\u0442 \u043F\u043E\u044D\u0442\u043E\u043C\u0443 \u044F \u0438
+    \u043F\u0440\u0438\u0448\u0435\u043B. \u042F \u0434\u0443\u043C\u0430\u044E,
+    \u0447\u0442\u043E \u044D\u0442\u043E \u043A\u043E\u043B\u044C\u0435 \u043A\u043E\u0433\u0434\u0430-\u0442\u043E
+    \u0434\u0430\u0432\u043D\u043E \u0441\u0434\u0435\u043B\u0430\u043B\u0438 \u043A\u0443\u0437\u043D\u0435\u0446\u044B
+    \u0441\u0432\u0435\u0442\u0430 \u0434\u043B\u044F \u0430\u043A\u0442\u0438\u0432\u0430\u0446\u0438\u0438
+    \u0433\u043B\u0430\u0432\u043D\u043E\u0433\u043E \u0441\u0430\u043F\u0444\u0438\u0440\u0430
+    \u0441\u0432\u043E\u0435\u0439 \u0433\u0438\u043B\u044C\u0434\u0438\u0438. \u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434,
+    \u043F\u043E\u0436\u0430\u043B\u0443\u0439\u0441\u0442\u0430, \u0440\u0430\u0441\u0441\u043A\u0430\u0436\u0438\u0442\u0435
+    \u0435\u0439 \u043E\u0431 \u0438\u0441\u0442\u043E\u0440\u0438\u0438 \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0430."
+  en: That's why I came. I believe this necklace was made long ago by the Lightsmiths
+    to activate their guild's master sapphire. Barthold, please tell her about the
+    artifact's history.
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1001 &430435638
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1115,6 +1480,15 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 642380545651151106, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
+      objectReference: {fileID: 0}
+    - target: {fileID: 994971935416192131, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Ah, Mr. Leoran! My name is Katerina, let's get acquainted. How can I
+        help you?
+      objectReference: {fileID: 0}
     - target: {fileID: 1089423395009574088, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -1273,6 +1647,10 @@ PrefabInstance:
     - target: {fileID: 4674340759688404381, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_text
       value: "\u041A\u0430\u0442\u0435\u0440\u0438\u043D\u0430"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6637645498422052169, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
@@ -1523,6 +1901,7 @@ GameObject:
   - component: {fileID: 553332660}
   - component: {fileID: 553332662}
   - component: {fileID: 553332661}
+  - component: {fileID: 553332663}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1649,6 +2028,175 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 553332659}
   m_CullTransparentMesh: 1
+--- !u!114 &553332663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 553332659}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 553332661}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0414\u0430, \u0432\u0441\u0435 \u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E.
+    \u0414\u043B\u044F \u044D\u0442\u043E\u0433\u043E \u043D\u0430\u043C \u043D\u0443\u0436\u043D\u043E
+    \u0432\u0430\u0448\u0435 \u043A\u043E\u043B\u044C\u0435."
+  en: Yes, that's right. For this we need your necklace.
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1 &606651452
 GameObject:
   m_ObjectHideFlags: 0
@@ -1728,6 +2276,7 @@ GameObject:
   - component: {fileID: 616268241}
   - component: {fileID: 616268243}
   - component: {fileID: 616268242}
+  - component: {fileID: 616268244}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1857,6 +2406,178 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 616268240}
   m_CullTransparentMesh: 1
+--- !u!114 &616268244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 616268240}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 616268242}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439\u0442\u0435!
+    \u041F\u0440\u043E\u0441\u0442\u0438\u0442\u0435, \u0447\u0442\u043E \u043F\u0440\u0438\u0448\u043B\u0438
+    \u0431\u0435\u0437 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u044F.
+    \u042F \u041B\u0435\u043E\u0440\u0430\u043D, \u044E\u0432\u0435\u043B\u0438\u0440,
+    \u043D\u0435\u0434\u0430\u0432\u043D\u043E \u0432\u044B \u043F\u0440\u0438\u0445\u043E\u0434\u0438\u043B\u0438
+    \u043A\u043E \u043C\u043D\u0435."
+  en: Hello! Sorry for coming uninvited. I'm Leoran, a jeweler. You visited me recently.
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1001 &617147834
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1864,6 +2585,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 642380545651151106, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
+      objectReference: {fileID: 0}
+    - target: {fileID: 994971935416192131, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Yes, let's go quickly!
+      objectReference: {fileID: 0}
     - target: {fileID: 1089423395009574088, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2023,6 +2752,10 @@ PrefabInstance:
     - target: {fileID: 4674340759688404381, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_text
       value: "\u041A\u0430\u0442\u0435\u0440\u0438\u043D\u0430"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6637645498422052169, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
@@ -2211,6 +2944,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 642380545651151106, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
+      objectReference: {fileID: 0}
+    - target: {fileID: 994971935416192131, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: I'll give it to you, but only if you take me with you.
+      objectReference: {fileID: 0}
     - target: {fileID: 1089423395009574088, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2374,6 +3115,10 @@ PrefabInstance:
       propertyPath: m_text
       value: "\u041A\u0430\u0442\u0435\u0440\u0438\u043D\u0430"
       objectReference: {fileID: 0}
+    - target: {fileID: 6637645498422052169, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
 --- !u!224 &785847259 stripped
@@ -2534,6 +3279,7 @@ GameObject:
   - component: {fileID: 876320118}
   - component: {fileID: 876320120}
   - component: {fileID: 876320119}
+  - component: {fileID: 876320121}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2658,6 +3404,173 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 876320117}
   m_CullTransparentMesh: 1
+--- !u!114 &876320121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 876320117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 876320119}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u041F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u0442\u044C"
+  en: Skip
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1 &896014727
 GameObject:
   m_ObjectHideFlags: 0
@@ -2758,6 +3671,7 @@ GameObject:
   - component: {fileID: 924155421}
   - component: {fileID: 924155423}
   - component: {fileID: 924155422}
+  - component: {fileID: 924155424}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2884,6 +3798,175 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 924155420}
   m_CullTransparentMesh: 1
+--- !u!114 &924155424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 924155420}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 924155422}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0421\u043A\u0430\u0436\u0438\u0442\u0435, \u0430 \u0432\u044B \u0447\u0442\u043E-\u043D\u0438\u0431\u0443\u0434\u044C
+    \u0441\u043B\u044B\u0448\u0430\u043B\u0438 \u043E \u0433\u0438\u043B\u044C\u0434\u0438\u0438
+    \u041A\u0443\u0437\u043D\u0435\u0446\u043E\u0432 \u0441\u0432\u0435\u0442\u0430?"
+  en: Tell me, have you heard anything about the Lightsmiths Guild?
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1 &989713692 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2706241916155927837, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
@@ -3100,6 +4183,10 @@ PrefabInstance:
     - target: {fileID: 6097920562982484660, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 49
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: en
+      value: In ancient times... (tells a story)
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x
@@ -3448,6 +4535,7 @@ GameObject:
   - component: {fileID: 1257827126}
   - component: {fileID: 1257827128}
   - component: {fileID: 1257827127}
+  - component: {fileID: 1257827129}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3573,6 +4661,174 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1257827125}
   m_CullTransparentMesh: 1
+--- !u!114 &1257827129
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1257827125}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 1257827127}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0412\u0430\u0448\u0435 \u043A\u043E\u043B\u044C\u0435 \u0441 \u0441\u0430\u043F\u0444\u0438\u0440\u043E\u043C
+    \u0432\u0441\u0435 \u0435\u0449\u0435 \u0443 \u0432\u0430\u0441?"
+  en: Do you still have your sapphire necklace?
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1001 &1293199711
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4109,6 +5365,15 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 642380545651151106, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
+      objectReference: {fileID: 0}
+    - target: {fileID: 994971935416192131, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: My grandmother mentioned something similar once. I think it has something
+        to do with the sapphire necklace.
+      objectReference: {fileID: 0}
     - target: {fileID: 1089423395009574088, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -4268,6 +5533,10 @@ PrefabInstance:
     - target: {fileID: 4674340759688404381, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_text
       value: "\u041A\u0430\u0442\u0435\u0440\u0438\u043D\u0430"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6637645498422052169, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
@@ -5446,6 +6715,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 642380545651151106, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
+      objectReference: {fileID: 0}
+    - target: {fileID: 994971935416192131, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Yes, so what?
+      objectReference: {fileID: 0}
     - target: {fileID: 1089423395009574088, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -5601,6 +6878,10 @@ PrefabInstance:
     - target: {fileID: 4674340759688404381, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_text
       value: "\u041A\u0430\u0442\u0435\u0440\u0438\u043D\u0430"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6637645498422052169, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}

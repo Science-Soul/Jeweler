@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.Collections.Generic;
 using DG.Tweening;
@@ -85,7 +85,7 @@ public class SlideHandler : MonoBehaviour
         {
             buttonsTween?.Kill();
             buttons.GetComponent<CanvasGroup>().alpha = 0;
-            buttonsTween = buttons.GetComponent<CanvasGroup>().DOFade(1, 1f).SetDelay(1.5f).SetEase(Ease.Linear).OnComplete(() =>
+            buttonsTween = buttons.GetComponent<CanvasGroup>().DOFade(1, 0.5f).SetDelay(0.7f).SetEase(Ease.Linear).OnComplete(() =>
             {
                 buttons.GetComponent<CanvasGroup>().interactable = true;
             });

@@ -354,6 +354,7 @@ GameObject:
   - component: {fileID: 218947588}
   - component: {fileID: 218947590}
   - component: {fileID: 218947589}
+  - component: {fileID: 218947591}
   m_Layer: 5
   m_Name: Title
   m_TagString: Untagged
@@ -478,6 +479,173 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 218947587}
   m_CullTransparentMesh: 1
+--- !u!114 &218947591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218947587}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 218947589}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u041F\u0440\u043E\u043B\u043E\u0433"
+  en: Prologue
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1 &341516540
 GameObject:
   m_ObjectHideFlags: 0
@@ -1251,6 +1419,35 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 552670844}
     m_Modifications:
+    - target: {fileID: 2096266570753963378, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+      propertyPath: en
+      value: However, the artifact's powers weren't infinite. Humanity's greatest
+        minds realized that special magical rituals were needed to maintain balance.
+        They founded the Lightsmiths' Guild, which specialized in studying the artifact
+        and maintaining its magical properties. The artifact was given the name "Aegis
+        of Eternal Radiance."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2096266570753963378, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+      propertyPath: ru
+      value: "\u041E\u0434\u043D\u0430\u043A\u043E \u0441\u0438\u043B\u044B \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0430
+        \u043D\u0435 \u0431\u044B\u043B\u0438 \u0431\u0435\u0441\u043A\u043E\u043D\u0435\u0447\u043D\u044B\u043C\u0438.
+        \u0412\u0435\u043B\u0438\u0447\u0430\u0439\u0448\u0438\u0435 \u0443\u043C\u044B
+        \u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u0441\u0442\u0432\u0430
+        \u043F\u043E\u043D\u044F\u043B\u0438, \u0447\u0442\u043E \u0434\u043B\u044F
+        \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0430\u043D\u0438\u044F \u0431\u0430\u043B\u0430\u043D\u0441\u0430
+        \u043D\u0443\u0436\u043D\u043E \u043F\u0440\u043E\u0432\u043E\u0434\u0438\u0442\u044C
+        \u0441\u043F\u0435\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0435 \u043C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u0438\u0435
+        \u0440\u0438\u0442\u0443\u0430\u043B\u044B. \u041E\u043D\u0438 \u043E\u0441\u043D\u043E\u0432\u0430\u043B\u0438
+        \u0433\u0438\u043B\u044C\u0434\u0438\u044E \u041A\u0443\u0437\u043D\u0435\u0446\u043E\u0432
+        \u0441\u0432\u0435\u0442\u0430, \u0441\u043F\u0435\u0446\u0438\u0430\u043B\u0438\u0437\u0438\u0440\u0443\u044E\u0449\u0443\u044E\u0441\u044F
+        \u043D\u0430 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u0438 \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0430
+        \u0438 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0430\u043D\u0438\u0438
+        \u0435\u0433\u043E \u043C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u0438\u0445
+        \u0441\u0432\u043E\u0439\u0441\u0442\u0432. \u0410\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0443
+        \u0431\u044B\u043B\u043E \u0434\u0430\u043D\u043E <align=center>\u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435
+        - \u042D\u0433\u0438\u0434\u0430 \u0432\u0435\u0447\u043D\u043E\u0433\u043E
+        \u0441\u0438\u044F\u043D\u0438\u044F.\r</align>"
+      objectReference: {fileID: 0}
     - target: {fileID: 5846215786271189016, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
       propertyPath: m_text
       value: "\u041E\u0434\u043D\u0430\u043A\u043E \u0441\u0438\u043B\u044B \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0430
@@ -1410,6 +1607,7 @@ GameObject:
   - component: {fileID: 892101867}
   - component: {fileID: 892101869}
   - component: {fileID: 892101868}
+  - component: {fileID: 892101870}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1534,6 +1732,173 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 892101866}
   m_CullTransparentMesh: 1
+--- !u!114 &892101870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 892101866}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 892101868}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u041F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u0442\u044C"
+  en: Skip
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1 &893217784
 GameObject:
   m_ObjectHideFlags: 0
@@ -2125,6 +2490,7 @@ GameObject:
   - component: {fileID: 1559481390}
   - component: {fileID: 1559481392}
   - component: {fileID: 1559481391}
+  - component: {fileID: 1559481393}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2249,6 +2615,173 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1559481389}
   m_CullTransparentMesh: 1
+--- !u!114 &1559481393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1559481389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34f36451b093ee4c83ad4aa5459d2ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMPComponent: {fileID: 1559481391}
+  uniqueFontTMP: {fileID: 0}
+  textLComponent: {fileID: 0}
+  info:
+    domainAutoLocalization: com
+    languages:
+      ru: 1
+      en: 1
+      tr: 1
+      az: 0
+      be: 0
+      he: 0
+      hy: 0
+      ka: 0
+      et: 0
+      fr: 0
+      kk: 0
+      ky: 0
+      lt: 0
+      lv: 0
+      ro: 0
+      tg: 0
+      tk: 0
+      uk: 0
+      uz: 0
+      es: 0
+      pt: 0
+      ar: 0
+      id: 0
+      ja: 0
+      it: 0
+      de: 0
+      hi: 0
+    fonts:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsTMP:
+      defaultFont: []
+      ru: []
+      en: []
+      tr: []
+      az: []
+      be: []
+      he: []
+      hy: []
+      ka: []
+      et: []
+      fr: []
+      kk: []
+      ky: []
+      lt: []
+      lv: []
+      ro: []
+      tg: []
+      tk: []
+      uk: []
+      uz: []
+      es: []
+      pt: []
+      ar: []
+      id: []
+      ja: []
+      it: []
+      de: []
+      hi: []
+    fontsSizeCorrect:
+      ru: 
+      en: 
+      tr: 
+      az: 
+      be: 
+      he: 
+      hy: 
+      ka: 
+      et: 
+      fr: 
+      kk: 
+      ky: 
+      lt: 
+      lv: 
+      ro: 
+      tg: 
+      tk: 
+      uk: 
+      uz: 
+      es: 
+      pt: 
+      ar: 
+      id: 
+      ja: 
+      it: 
+      de: 
+      hi: 
+  text: 
+  ru: "\u0412\u043F\u0435\u0440\u0435\u0434"
+  en: Forward
+  tr: 
+  az: 
+  be: 
+  he: 
+  hy: 
+  ka: 
+  et: 
+  fr: 
+  kk: 
+  ky: 
+  lt: 
+  lv: 
+  ro: 
+  tg: 
+  tk: 
+  uk: 
+  uz: 
+  es: 
+  pt: 
+  ar: 
+  id: 
+  ja: 
+  it: 
+  de: 
+  hi: 
+  changeOnlyFont: 0
+  fontNumber: 0
+  uniqueFont: {fileID: 0}
+  additionalText: {fileID: 0}
+  textHeight: 20
+  processTranslateLabel: 
+  componentTextField: 0
+  countLang: 0
 --- !u!1001 &1580788980
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2256,6 +2789,31 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1187197261}
     m_Modifications:
+    - target: {fileID: 2096266570753963378, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+      propertyPath: en
+      value: One day, discord arose within the guild. The lightsmiths could not agree
+        on the rational use of the artifact. The disunited guild could no longer
+        maintain the artifact. Gradually, the Aegis began to fade. The Light lost
+        its magical properties. The world plunged into a dreary grayness...
+      objectReference: {fileID: 0}
+    - target: {fileID: 2096266570753963378, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+      propertyPath: ru
+      value: "\u041E\u0434\u043D\u0430\u0436\u0434\u044B \u0432 \u0433\u0438\u043B\u044C\u0434\u0438\u0438
+        \u0441\u043B\u0443\u0447\u0438\u043B\u0441\u044F \u0440\u0430\u0437\u0434\u043E\u0440.
+        \u041A\u0443\u0437\u043D\u0435\u0446\u044B \u043D\u0435 \u0441\u043C\u043E\u0433\u043B\u0438
+        \u0434\u043E\u0433\u043E\u0432\u043E\u0440\u0438\u0442\u044C\u0441\u044F
+        \u043E \u0440\u0430\u0446\u0438\u043E\u043D\u0430\u043B\u044C\u043D\u043E\u043C
+        \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u043D\u0438\u0438
+        \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0430. \u0420\u0430\u0437\u0440\u043E\u0437\u043D\u0435\u043D\u043D\u0430\u044F
+        \u0433\u0438\u043B\u044C\u0434\u0438\u044F \u0431\u043E\u043B\u044C\u0448\u0435
+        \u043D\u0435 \u043C\u043E\u0433\u043B\u0430 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0442\u044C
+        \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442. \u041F\u043E\u0441\u0442\u0435\u043F\u0435\u043D\u043D\u043E
+        \u042D\u0433\u0438\u0434\u0430 \u043D\u0430\u0447\u0430\u043B\u0430 \u0443\u0433\u0430\u0441\u0430\u0442\u044C.
+        \u0421\u0432\u0435\u0442 \u043F\u043E\u0442\u0435\u0440\u044F\u043B \u0441\u0432\u043E\u0438
+        <align=center>\u043C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u0438\u0435
+        \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430. \u041C\u0438\u0440 \u043F\u043E\u0433\u0440\u0443\u0437\u0438\u043B\u0441\u044F
+        \u0432 \u0443\u043D\u044B\u043B\u0443\u044E \u0441\u0435\u0440\u043E\u0441\u0442\u044C...</align>"
+      objectReference: {fileID: 0}
     - target: {fileID: 5846215786271189016, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
       propertyPath: m_text
       value: "\u041E\u0434\u043D\u0430\u0436\u0434\u044B \u0432 \u0433\u0438\u043B\u044C\u0434\u0438\u0438
@@ -3538,6 +4096,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1255971831}
     m_Modifications:
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: en
+      value: Continue
+      objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
       value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
@@ -3739,6 +4301,38 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 5933078777642156459}
     m_Modifications:
+    - target: {fileID: 2096266570753963378, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+      propertyPath: en
+      value: Billions of years later, the artifact was discovered by humans. With
+        its help, they learned to imbue all the world's precious stones with magical
+        properties. This was a true breakthrough - people could now easily heal their
+        ailments, grow grain in their fields, stay warm in winter, and power various
+        mechanisms and machines...
+      objectReference: {fileID: 0}
+    - target: {fileID: 2096266570753963378, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+      propertyPath: ru
+      value: "\u0421\u043F\u0443\u0441\u0442\u044F \u043C\u0438\u043B\u043B\u0438\u0430\u0440\u0434\u044B
+        \u043B\u0435\u0442 \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442 \u0431\u044B\u043B
+        \u043E\u0431\u043D\u0430\u0440\u0443\u0436\u0435\u043D \u043B\u044E\u0434\u044C\u043C\u0438.
+        \u0421 \u0435\u0433\u043E \u043F\u043E\u043C\u043E\u0449\u044C\u044E \u043E\u043D\u0438
+        \u043D\u0430\u0443\u0447\u0438\u043B\u0438\u0441\u044C \u043D\u0430\u0434\u0435\u043B\u044F\u0442\u044C
+        \u043C\u0430\u0433\u0438\u0447\u0435\u0441\u043A\u0438\u043C\u0438 \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430\u043C\u0438
+        \u0432\u0441\u0435 \u0434\u0440\u0430\u0433\u043E\u0446\u0435\u043D\u043D\u044B\u0435
+        \u043A\u0430\u043C\u043D\u0438 \u043C\u0438\u0440\u0430. \u042D\u0442\u043E
+        \u0431\u044B\u043B \u043D\u0430\u0441\u0442\u043E\u044F\u0449\u0438\u0439
+        \u043F\u0440\u043E\u0440\u044B\u0432 - \u0442\u0435\u043F\u0435\u0440\u044C
+        \u043B\u044E\u0434\u0438 \u043C\u043E\u0433\u043B\u0438 \u043B\u0435\u0433\u043A\u043E
+        \u0438\u0441\u0446\u0435\u043B\u044F\u0442\u044C \u0441\u0432\u043E\u0438
+        \u043D\u0435\u0434\u0443\u0433\u0438, \u0440\u0430\u0441\u0442\u0438\u0442\u044C
+        \u0445\u043B\u0435\u0431 \u043D\u0430 \u043F\u043E\u043B\u044F\u0445, \u0441\u043E\u0433\u0440\u0435\u0432\u0430\u0442\u044C\u0441\u044F
+        \u0437\u0438\u043C\u043E\u0439, \u043F\u0440\u0438\u0432\u043E\u0434\u0438\u0442\u044C
+        \u0432 \u0434\u0432\u0438\u0436\u0435\u043D\u0438\u0435   \u0440\u0430\u0437\u043B\u0438\u0447\u043D\u044B\u0435
+        \u043C\u0435\u0445\u0430\u043D\u0438\u0437\u043C\u044B \u0438 \u043C\u0430\u0448\u0438\u043D\u044B..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2096266570753963378, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
+      propertyPath: textHeight
+      value: 103.81
+      objectReference: {fileID: 0}
     - target: {fileID: 5846215786271189016, guid: 29a2c1bd66fa6914eb9f0aa415c04c84, type: 3}
       propertyPath: m_text
       value: "\u0421\u043F\u0443\u0441\u0442\u044F \u043C\u0438\u043B\u043B\u0438\u0430\u0440\u0434\u044B
@@ -4082,6 +4676,11 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 954592364}
     m_Modifications:
+    - target: {fileID: 88776203568684286, guid: 6b7158ccd4010ff438945ef7ccaaefe2, type: 3}
+      propertyPath: en
+      value: In times long past, the Ancients created an artifact that contained
+        primordial magic.
+      objectReference: {fileID: 0}
     - target: {fileID: 1302672821171749712, guid: 6b7158ccd4010ff438945ef7ccaaefe2, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -4389,6 +4988,10 @@ PrefabInstance:
     - target: {fileID: 8948010791282018134, guid: 6b7158ccd4010ff438945ef7ccaaefe2, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 11.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054332708636041379, guid: 6b7158ccd4010ff438945ef7ccaaefe2, type: 3}
+      propertyPath: textHeight
+      value: 100
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6b7158ccd4010ff438945ef7ccaaefe2, type: 3}
