@@ -590,6 +590,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 28
       objectReference: {fileID: 0}
+    - target: {fileID: 2597682013296322640, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u041F\u043E\u0441\u044B\u043B\u044C\u043D\u044B\u0439 \u043A\u043E\u0440\u043E\u043B\u044F"
+      objectReference: {fileID: 0}
     - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: en
       value: Absolutely right! That's why the king sent me to you. He asks for your
@@ -640,6 +644,10 @@ PrefabInstance:
     - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: en
       value: Continue
+      objectReference: {fileID: 0}
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
       objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
@@ -1730,6 +1738,10 @@ PrefabInstance:
     - target: {fileID: 2591974943907499418, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 28
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597682013296322640, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u041F\u043E\u0441\u044B\u043B\u044C\u043D\u044B\u0439 \u043A\u043E\u0440\u043E\u043B\u044F"
       objectReference: {fileID: 0}
     - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: en
@@ -3236,6 +3248,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 28
       objectReference: {fileID: 0}
+    - target: {fileID: 2597682013296322640, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u041F\u043E\u0441\u044B\u043B\u044C\u043D\u044B\u0439 \u043A\u043E\u0440\u043E\u043B\u044F"
+      objectReference: {fileID: 0}
     - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: en
       value: Very good! We've dug into ancient records and discovered that your teacher
@@ -4162,6 +4178,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 28
       objectReference: {fileID: 0}
+    - target: {fileID: 2597682013296322640, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u041F\u043E\u0441\u044B\u043B\u044C\u043D\u044B\u0439 \u043A\u043E\u0440\u043E\u043B\u044F"
+      objectReference: {fileID: 0}
     - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: en
       value: There's a prominent mage in our city who owns a vast library. It would
@@ -4830,6 +4850,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 28
       objectReference: {fileID: 0}
+    - target: {fileID: 2597682013296322640, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u041F\u043E\u0441\u044B\u043B\u044C\u043D\u044B\u0439 \u043A\u043E\u0440\u043E\u043B\u044F"
+      objectReference: {fileID: 0}
     - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: en
       value: The fact is, you are the only apprentice of the venerable Mr. Armand,
@@ -5340,6 +5364,10 @@ PrefabInstance:
     - target: {fileID: 2591974943907499418, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 28
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597682013296322640, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u041F\u043E\u0441\u044B\u043B\u044C\u043D\u044B\u0439 \u043A\u043E\u0440\u043E\u043B\u044F"
       objectReference: {fileID: 0}
     - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: en
@@ -5993,6 +6021,10 @@ PrefabInstance:
     - target: {fileID: 2591974943907499418, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 344
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597682013296322640, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
+      propertyPath: ru
+      value: "\u041F\u043E\u0441\u044B\u043B\u044C\u043D\u044B\u0439 \u043A\u043E\u0440\u043E\u043B\u044F"
       objectReference: {fileID: 0}
     - target: {fileID: 8322369067439896449, guid: 333adcc5ef2d4584980b2fc5a9b87f03, type: 3}
       propertyPath: en

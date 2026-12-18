@@ -63,6 +63,12 @@ public class DialogLocalizationHelper : EditorWindow
             Debug.Log("Ссылки LanguageYG успешно обновлены!");
         }
 
+        GUILayout.Space(10);
+        if (GUILayout.Button("Обновить поле RU из TextMeshPro во всех сценах"))
+        {
+            SyncRuFromTMPInAllScenes();
+        }
+
     }
 
     private static void SetupLanguageYGInPrefabs()
@@ -552,5 +558,49 @@ public class DialogLocalizationHelper : EditorWindow
         return true;
     }
 
+    private static void SyncRuFromTMPInAllScenes()
+    {
+        int totalUpdated = 0;
+
+        foreach (var scene in EditorBuildSettings.scenes)
+        {
+            if (!scene.enabled) continue;
+
+            var openedScene = EditorSceneManager.OpenScene(scene.path);
+            bool sceneModified = false;
+
+            foreach (var lang in Resources.FindObjectsOfTypeAll<LanguageYG>())
+            {
+                if (EditorUtility.IsPersistent(lang.transform.root.gameObject)) continue;
+
+                var tmp = lang.GetComponent<TextMeshProUGUI>();
+                if (tmp == null) continue;
+
+                // Пропускаем, если в TMPro сейчас пусто или уже загрузился английский перевод
+                if (string.IsNullOrWhiteSpace(tmp.text)) continue;
+
+                // Если текст в TMPro отличается от поля ru в LanguageYG — обновляем ru
+                if (lang.ru != tmp.text)
+                {
+                    Undo.RecordObject(lang, "Sync RU from TMPro");
+                    lang.ru = tmp.text;
+
+                    // Помечаем изменение для системы префабов Unity (чтобы override сохранился в сцене)
+                    PrefabUtility.RecordPrefabInstancePropertyModifications(lang);
+                    EditorUtility.SetDirty(lang);
+
+                    sceneModified = true;
+                    totalUpdated++;
+                }
+            }
+
+            if (sceneModified)
+            {
+                EditorSceneManager.SaveScene(openedScene);
+            }
+        }
+
+        Debug.Log($"Синхронизация завершена! Обновлено полей RU в сценах: {totalUpdated}");
+    }
 
 }

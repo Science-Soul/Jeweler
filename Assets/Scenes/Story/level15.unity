@@ -134,6 +134,10 @@ PrefabInstance:
       propertyPath: en
       value: That's better.
       objectReference: {fileID: 0}
+    - target: {fileID: 44110718064838040, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
+      propertyPath: ru
+      value: "\u0422\u0430\u043A-\u0442\u043E \u043B\u0443\u0447\u0448\u0435."
+      objectReference: {fileID: 0}
     - target: {fileID: 929258343488572282, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -398,6 +402,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 2040410664}
     m_Modifications:
+    - target: {fileID: 6004550698815840126, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434"
+      objectReference: {fileID: 0}
     - target: {fileID: 6097920562982484660, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -417,6 +425,29 @@ PrefabInstance:
         Each type of stone corresponded to a guild. We must find the old guild halls
         and figure out how to restore the stones. The guilds' locations are known.
         The ruby \u200B\u200Bguild is the closest. I suggest starting there."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0414\u0430. \u041D\u043E \u0441\u0435\u0439\u0447\u0430\u0441 \u043E\u043D
+        \u0442\u0440\u0435\u0431\u0443\u0435\u0442 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F.
+        \u042D\u0433\u0438\u0434\u0430 \u0441\u043E\u0441\u0442\u043E\u0438\u0442
+        \u0438\u0437 \u043A\u0430\u043C\u043D\u0435\u0439 \u0448\u0435\u0441\u0442\u0438
+        \u0432\u0438\u0434\u043E\u0432: \u0440\u0443\u0431\u0438\u043D, \u0438\u0437\u0443\u043C\u0440\u0443\u0434,
+        \u0442\u043E\u043F\u0430\u0437, \u0430\u043A\u0432\u0430\u043C\u0430\u0440\u0438\u043D,
+        \u0430\u043C\u0435\u0442\u0438\u0441\u0442 \u0438 \u0441\u0430\u043F\u0444\u0438\u0440.
+        \u041A\u0430\u0436\u0434\u043E\u043C\u0443 \u0432\u0438\u0434\u0443 \u043A\u0430\u043C\u043D\u044F
+        \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u043E\u0432\u0430\u043B\u0430
+        \u043E\u0434\u043D\u0430 \u0433\u0438\u043B\u044C\u0434\u0438\u044F. \u041C\u044B
+        \u0434\u043E\u043B\u0436\u043D\u044B \u043E\u0442\u044B\u0441\u043A\u0430\u0442\u044C
+        \u0441\u0442\u0430\u0440\u044B\u0435 \u0437\u0430\u043B\u044B \u0433\u0438\u043B\u044C\u0434\u0438\u0439
+        \u0438 \u0432\u044B\u044F\u0441\u043D\u0438\u0442\u044C, \u043A\u0430\u043A
+        \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C
+        \u043A\u0430\u043C\u043D\u0438. \u041C\u0435\u0441\u0442\u043E\u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435
+        \u0433\u0438\u043B\u044C\u0434\u0438\u0439 \u0438\u0437\u0432\u0435\u0441\u0442\u043D\u043E.
+        \u0413\u0438\u043B\u044C\u0434\u0438\u044F \u0440\u0443\u0431\u0438\u043D\u0430
+        \u043D\u0430\u0445\u043E\u0434\u0438\u0442\u0441\u044F \u0431\u043B\u0438\u0436\u0435
+        \u0432\u0441\u0435\u0433\u043E. \u041F\u0440\u0435\u0434\u043B\u0430\u0433\u0430\u044E
+        \u043D\u0430\u0447\u0430\u0442\u044C \u0441 \u043D\u0435\u0435."
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x
@@ -1621,6 +1652,11 @@ PrefabInstance:
       propertyPath: en
       value: Okay. Then let's get going.
       objectReference: {fileID: 0}
+    - target: {fileID: 44110718064838040, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
+      propertyPath: ru
+      value: "\u0425\u043E\u0440\u043E\u0448\u043E. \u0422\u043E\u0433\u0434\u0430
+        \u0432\u044B\u0434\u0432\u0438\u0433\u0430\u0435\u043C\u0441\u044F."
+      objectReference: {fileID: 0}
     - target: {fileID: 929258343488572282, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -2256,6 +2292,13 @@ PrefabInstance:
       value: Incredible! Could this artifact really be powering the entire world
         with magic?
       objectReference: {fileID: 0}
+    - target: {fileID: 44110718064838040, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
+      propertyPath: ru
+      value: "\u041D\u0435\u0432\u0435\u0440\u043E\u044F\u0442\u043D\u043E! \u041D\u0435\u0443\u0436\u0435\u043B\u0438
+        \u044D\u0442\u043E\u0442 \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442
+        \u043F\u0438\u0442\u0430\u0435\u0442 \u0432\u0435\u0441\u044C \u0441\u0432\u0435\u0442
+        \u043C\u0430\u0433\u0438\u0435\u0439?"
+      objectReference: {fileID: 0}
     - target: {fileID: 929258343488572282, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -2778,6 +2821,10 @@ PrefabInstance:
     - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: en
       value: Continue
+      objectReference: {fileID: 0}
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
       objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
@@ -3450,6 +3497,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 2040410664}
     m_Modifications:
+    - target: {fileID: 6004550698815840126, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434"
+      objectReference: {fileID: 0}
     - target: {fileID: 6097920562982484660, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -3465,6 +3516,11 @@ PrefabInstance:
     - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: en
       value: Look! It's Aegis!
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0421\u043C\u043E\u0442\u0440\u0438! \u042D\u0442\u043E \u0436\u0435
+        \u042D\u0433\u0438\u0434\u0430!"
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x

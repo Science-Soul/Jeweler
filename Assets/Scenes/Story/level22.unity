@@ -134,6 +134,10 @@ PrefabInstance:
       propertyPath: en
       value: What a mess inside!
       objectReference: {fileID: 0}
+    - target: {fileID: 44110718064838040, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
+      propertyPath: ru
+      value: "\u041D\u0443 \u0438 \u0440\u0430\u0437\u0440\u0443\u0445\u0430 \u0432\u043D\u0443\u0442\u0440\u0438!"
+      objectReference: {fileID: 0}
     - target: {fileID: 929258343488572282, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -2287,6 +2291,12 @@ PrefabInstance:
       propertyPath: en
       value: What a nightmare! Okay, the eyes are afraid, but the hands do it!
       objectReference: {fileID: 0}
+    - target: {fileID: 44110718064838040, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
+      propertyPath: ru
+      value: "\u041A\u043E\u0448\u043C\u0430\u0440! \u041D\u0443 \u043B\u0430\u0434\u043D\u043E,
+        \u0433\u043B\u0430\u0437\u0430 \u0431\u043E\u044F\u0442\u0441\u044F, \u0430
+        \u0440\u0443\u043A\u0438 \u0434\u0435\u043B\u0430\u044E\u0442!"
+      objectReference: {fileID: 0}
     - target: {fileID: 929258343488572282, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -3069,6 +3079,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 5387011712700824294, guid: 24d5b2bae347e784aa46b9c8325c7c6e, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 24d5b2bae347e784aa46b9c8325c7c6e, type: 3}
 --- !u!1 &1318162535
@@ -3637,6 +3651,10 @@ PrefabInstance:
     - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: en
       value: Continue
+      objectReference: {fileID: 0}
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
       objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
@@ -4404,9 +4422,21 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 2040410664}
     m_Modifications:
+    - target: {fileID: 6004550698815840126, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434"
+      objectReference: {fileID: 0}
     - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: en
       value: It looks like we'll have to recover these records to continue our journey.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u041F\u043E\u0445\u043E\u0436\u0435, \u0447\u0442\u043E \u043D\u0430\u043C
+        \u043F\u0440\u0438\u0434\u0435\u0442\u0441\u044F \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C
+        \u044D\u0442\u0438 \u0437\u0430\u043F\u0438\u0441\u0438, \u0447\u0442\u043E\u0431\u044B
+        \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C \u043D\u0430\u0448
+        \u043F\u0443\u0442\u044C."
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x
@@ -4547,6 +4577,13 @@ PrefabInstance:
       propertyPath: en
       value: What are those torn pieces of paper around the emerald? Is magic running
         amok?
+      objectReference: {fileID: 0}
+    - target: {fileID: 44110718064838040, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
+      propertyPath: ru
+      value: "\u0427\u0442\u043E \u044D\u0442\u043E \u0437\u0430 \u0440\u0430\u0437\u043E\u0440\u0432\u0430\u043D\u043D\u044B\u0435
+        \u043A\u043B\u043E\u0447\u043A\u0438 \u0431\u0443\u043C\u0430\u0433\u0438
+        \u0432\u043E\u043A\u0440\u0443\u0433 \u0438\u0437\u0443\u043C\u0440\u0443\u0434\u0430?
+        \u041C\u0430\u0433\u0438\u044F \u0432\u0437\u0431\u0435\u0441\u0438\u043B\u0430\u0441\u044C??"
       objectReference: {fileID: 0}
     - target: {fileID: 929258343488572282, guid: a5c33638ff38c0d4ab8820002bc0f21b, type: 3}
       propertyPath: m_Pivot.x
@@ -4970,9 +5007,18 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 2040410664}
     m_Modifications:
+    - target: {fileID: 6004550698815840126, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434"
+      objectReference: {fileID: 0}
     - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: en
       value: It could have been worse, believe me.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u041C\u043E\u0433\u043B\u043E \u0431\u044B\u0442\u044C \u0438 \u0445\u0443\u0436\u0435,
+        \u0443\u0436 \u043F\u043E\u0432\u0435\u0440\u044C."
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x

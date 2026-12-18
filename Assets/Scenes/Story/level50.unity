@@ -571,6 +571,10 @@ PrefabInstance:
       propertyPath: en
       value: Continue
       objectReference: {fileID: 0}
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
       value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
@@ -2233,6 +2237,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 6004550698815840126, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434"
+      objectReference: {fileID: 0}
     - target: {fileID: 6097920562982484660, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2248,6 +2256,12 @@ PrefabInstance:
     - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: en
       value: Well done, Leoran! Now we need to get back to Aegis.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u041C\u043E\u043B\u043E\u0434\u0435\u0446, \u041B\u0435\u043E\u0440\u0430\u043D!
+        \u0422\u0435\u043F\u0435\u0440\u044C \u043D\u0443\u0436\u043D\u043E \u0432\u0435\u0440\u043D\u0443\u0442\u044C\u0441\u044F
+        \u043A \u042D\u0433\u0438\u0434\u0435."
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x
@@ -2750,9 +2764,22 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 642380545651151106, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: en
+      value: Katerina
+      objectReference: {fileID: 0}
+    - target: {fileID: 642380545651151106, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: ru
+      value: "\u041A\u0430\u0442\u0435\u0440\u0438\u043D\u0430"
+      objectReference: {fileID: 0}
     - target: {fileID: 994971935416192131, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: en
       value: I can't wait to see her!
+      objectReference: {fileID: 0}
+    - target: {fileID: 994971935416192131, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: ru
+      value: "\u041F\u043E\u0441\u043A\u043E\u0440\u0435\u0435 \u0431\u044B \u043D\u0430
+        \u043D\u0435\u0435 \u0432\u0437\u0433\u043B\u044F\u043D\u0443\u0442\u044C!"
       objectReference: {fileID: 0}
     - target: {fileID: 1089423395009574088, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_AnchorMax.y

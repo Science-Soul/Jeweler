@@ -3945,6 +3945,10 @@ PrefabInstance:
       propertyPath: en
       value: Continue
       objectReference: {fileID: 0}
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
       value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"

@@ -276,6 +276,15 @@ PrefabInstance:
       propertyPath: en
       value: Wow, Leoran! What a riot of colors!
       objectReference: {fileID: 0}
+    - target: {fileID: 827479374778777513, guid: bc6070cc56a2a864e91a1aef3a0ecbee, type: 3}
+      propertyPath: ru
+      value: "\u0412\u0430\u0443, \u041B\u0435\u043E\u0440\u0430\u043D! \u041A\u0430\u043A\u043E\u0435
+        \u0431\u0443\u0439\u0441\u0442\u0432\u043E \u043A\u0440\u0430\u0441\u043E\u043A!"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1865404967057884850, guid: bc6070cc56a2a864e91a1aef3a0ecbee, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0440\u0430\u0439\u0430\u043D"
+      objectReference: {fileID: 0}
     - target: {fileID: 2625495729963606321, guid: bc6070cc56a2a864e91a1aef3a0ecbee, type: 3}
       propertyPath: m_text
       value: "\u0412\u0430\u0443, \u041B\u0435\u043E\u0440\u0430\u043D! \u041A\u0430\u043A\u043E\u0435
@@ -540,6 +549,10 @@ PrefabInstance:
     - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: en
       value: Continue
+      objectReference: {fileID: 0}
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
       objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
@@ -1104,6 +1117,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 6004550698815840126, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434"
+      objectReference: {fileID: 0}
     - target: {fileID: 6097920562982484660, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -1120,6 +1137,13 @@ PrefabInstance:
       propertyPath: en
       value: Yes, there are no obstacles on the way. I think all the difficulties
         will be within.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0414\u0430, \u043D\u0430 \u043F\u0443\u0442\u0438 \u043D\u0435\u0442
+        \u043D\u0438\u043A\u0430\u043A\u0438\u0445 \u043F\u0440\u0435\u043F\u044F\u0442\u0441\u0442\u0432\u0438\u0439.
+        \u042F \u0434\u0443\u043C\u0430\u044E, \u0432\u0441\u0435 \u0441\u043B\u043E\u0436\u043D\u043E\u0441\u0442\u0438
+        \u0431\u0443\u0434\u0443\u0442 \u0432\u043D\u0443\u0442\u0440\u0438."
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x
@@ -2201,6 +2225,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 6004550698815840126, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434"
+      objectReference: {fileID: 0}
     - target: {fileID: 6097920562982484660, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2217,6 +2245,15 @@ PrefabInstance:
       propertyPath: en
       value: Bravo, Leoran! Your jewelry skills are superb. All that remains is to
         restore the Sapphire Guild.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0440\u0430\u0432\u043E, \u041B\u0435\u043E\u0440\u0430\u043D!
+        \u0422\u0432\u043E\u0438 \u043D\u0430\u0432\u044B\u043A\u0438 \u044E\u0432\u0435\u043B\u0438\u0440\u043D\u043E\u0433\u043E
+        \u0434\u0435\u043B\u0430 \u043F\u0440\u0435\u0432\u043E\u0441\u0445\u043E\u0434\u043D\u044B.
+        \u041D\u0430\u043C \u043E\u0441\u0442\u0430\u043B\u043E\u0441\u044C \u0442\u043E\u043B\u044C\u043A\u043E
+        \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C
+        \u0433\u0438\u043B\u044C\u0434\u0438\u044E \u0441\u0430\u043F\u0444\u0438\u0440\u0430."
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x

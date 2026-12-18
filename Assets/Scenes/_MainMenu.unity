@@ -2499,7 +2499,7 @@ MonoBehaviour:
       de: 
       hi: 
   text: 
-  ru: "\u042E\u0432\u0435\u043B\u0438\u0440"
+  ru: "Jeweler \n"
   en: Jeweler
   tr: 
   az: 
@@ -3933,7 +3933,7 @@ MonoBehaviour:
       de: 
       hi: 
   text: 
-  ru: "\u0438 \u0443\u0442\u0435\u0440\u044F\u043D\u043D\u044B\u0439 \u0441\u0432\u0435\u0442"
+  ru: "and the \nLost Light"
   en: "and the \nLost Light"
   tr: 
   az: 

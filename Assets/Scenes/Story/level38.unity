@@ -1671,6 +1671,10 @@ PrefabInstance:
       propertyPath: en
       value: Continue
       objectReference: {fileID: 0}
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
       value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
@@ -2947,6 +2951,10 @@ PrefabInstance:
       propertyPath: en
       value: Amethyst
       objectReference: {fileID: 0}
+    - target: {fileID: 1321120054095953060, guid: 6364746dd5d37134185f84b011af3063, type: 3}
+      propertyPath: ru
+      value: "\u0410\u043C\u0435\u0442\u0438\u0441\u0442"
+      objectReference: {fileID: 0}
     - target: {fileID: 1953706426514661527, guid: 6364746dd5d37134185f84b011af3063, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -2954,6 +2962,10 @@ PrefabInstance:
     - target: {fileID: 2008684354158039833, guid: 6364746dd5d37134185f84b011af3063, type: 3}
       propertyPath: en
       value: Chapter 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2008684354158039833, guid: 6364746dd5d37134185f84b011af3063, type: 3}
+      propertyPath: ru
+      value: "\u0413\u043B\u0430\u0432\u0430 5"
       objectReference: {fileID: 0}
     - target: {fileID: 2901050270186042824, guid: 6364746dd5d37134185f84b011af3063, type: 3}
       propertyPath: m_text

@@ -422,6 +422,10 @@ PrefabInstance:
       propertyPath: en
       value: Continue
       objectReference: {fileID: 0}
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
       value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
@@ -748,7 +752,7 @@ MonoBehaviour:
     languages:
       ru: 1
       en: 1
-      tr: 1
+      tr: 0
       az: 0
       be: 0
       he: 0
@@ -776,7 +780,8 @@ MonoBehaviour:
     fonts:
       defaultFont: []
       ru: []
-      en: []
+      en:
+      - {fileID: 12800000, guid: d6ccaa230c19c8c47907df1d01b84cb8, type: 3}
       tr: []
       az: []
       be: []
@@ -2195,7 +2200,7 @@ MonoBehaviour:
     languages:
       ru: 1
       en: 1
-      tr: 1
+      tr: 0
       az: 0
       be: 0
       he: 0
@@ -2223,7 +2228,8 @@ MonoBehaviour:
     fonts:
       defaultFont: []
       ru: []
-      en: []
+      en:
+      - {fileID: 12800000, guid: d6ccaa230c19c8c47907df1d01b84cb8, type: 3}
       tr: []
       az: []
       be: []
@@ -2498,7 +2504,7 @@ MonoBehaviour:
     languages:
       ru: 1
       en: 1
-      tr: 1
+      tr: 0
       az: 0
       be: 0
       he: 0
@@ -2526,7 +2532,8 @@ MonoBehaviour:
     fonts:
       defaultFont: []
       ru: []
-      en: []
+      en:
+      - {fileID: 12800000, guid: d6ccaa230c19c8c47907df1d01b84cb8, type: 3}
       tr: []
       az: []
       be: []
@@ -2739,6 +2746,10 @@ PrefabInstance:
     - target: {fileID: 3270933965570089492, guid: 14eda91b520ba1f44943d79c4be430b9, type: 3}
       propertyPath: en
       value: Lady in a dress
+      objectReference: {fileID: 0}
+    - target: {fileID: 3270933965570089492, guid: 14eda91b520ba1f44943d79c4be430b9, type: 3}
+      propertyPath: ru
+      value: "\u0414\u0430\u043C\u0430 \u0432 \u043F\u043B\u0430\u0442\u044C\u0435"
       objectReference: {fileID: 0}
     - target: {fileID: 6545774094604065875, guid: 14eda91b520ba1f44943d79c4be430b9, type: 3}
       propertyPath: m_Name
@@ -5256,6 +5267,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 642380545651151106, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
+      propertyPath: ru
+      value: "\u0414\u0430\u043C\u0430 \u0432 \u043F\u043B\u0430\u0442\u044C\u0435"
+      objectReference: {fileID: 0}
     - target: {fileID: 2706241916155927837, guid: 4af4dc894a51b7744bbbcf86174b50ec, type: 3}
       propertyPath: m_Name
       value: Slide 2
@@ -5596,6 +5611,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1864546258}
+    - target: {fileID: 5387011712700824294, guid: 24d5b2bae347e784aa46b9c8325c7c6e, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 24d5b2bae347e784aa46b9c8325c7c6e, type: 3}
 --- !u!114 &5135346660645137617

@@ -355,6 +355,10 @@ PrefabInstance:
       propertyPath: en
       value: Continue
       objectReference: {fileID: 0}
+    - target: {fileID: 1176778697866954840, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
+      propertyPath: ru
+      value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      objectReference: {fileID: 0}
     - target: {fileID: 1867777642259992740, guid: 4db17ae5763140b439879bd40301eeba, type: 3}
       propertyPath: m_text
       value: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
@@ -2125,6 +2129,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 6004550698815840126, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434"
+      objectReference: {fileID: 0}
     - target: {fileID: 6097920562982484660, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2143,6 +2151,23 @@ PrefabInstance:
         to activate the Master Sapphire. A perfect crystal is needed, passed down
         through the guild from generation to generation. It doesn't say where to
         find it.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u041B\u0435\u043E\u0440\u0430\u043D, \u044F \u043A\u043E\u0435-\u0447\u0442\u043E
+        \u0442\u0443\u0442 \u043D\u0430\u0448\u0435\u043B. \u0417\u0434\u0435\u0441\u044C
+        \u0441\u043A\u0430\u0437\u0430\u043D\u043E, \u0447\u0442\u043E \u0434\u043B\u044F
+        \u0430\u043A\u0442\u0438\u0432\u0430\u0446\u0438\u0438 \u0433\u043B\u0430\u0432\u043D\u043E\u0433\u043E
+        \u0441\u0430\u043F\u0444\u0438\u0440\u0430 \u043F\u0440\u043E\u0441\u0442\u044B\u0445
+        \u043A\u0430\u043C\u043D\u0435\u0439 \u043D\u0435\u0434\u043E\u0441\u0442\u0430\u0442\u043E\u0447\u043D\u043E.
+        \u041D\u0443\u0436\u0435\u043D \u0438\u0434\u0435\u0430\u043B\u044C\u043D\u044B\u0439
+        \u043A\u0440\u0438\u0441\u0442\u0430\u043B\u043B, \u043A\u043E\u0442\u043E\u0440\u044B\u0439
+        \u043F\u0435\u0440\u0435\u0434\u0430\u0435\u0442\u0441\u044F \u043C\u0435\u0436\u0434\u0443
+        \u0447\u043B\u0435\u043D\u0430\u043C\u0438 \u0433\u0438\u043B\u044C\u0434\u0438\u0438
+        \u0438\u0437 \u043F\u043E\u043A\u043E\u043B\u0435\u043D\u0438\u044F \u0432
+        \u043F\u043E\u043A\u043E\u043B\u0435\u043D\u0438\u0435. \u0417\u0434\u0435\u0441\u044C
+        \u043D\u0435 \u0441\u043A\u0430\u0437\u0430\u043D\u043E, \u0433\u0434\u0435
+        \u0435\u0433\u043E \u0438\u0441\u043A\u0430\u0442\u044C."
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x
@@ -2296,6 +2321,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 91298524}
     m_Modifications:
+    - target: {fileID: 6004550698815840126, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0411\u0430\u0440\u0442\u043E\u043B\u044C\u0434"
+      objectReference: {fileID: 0}
     - target: {fileID: 6097920562982484660, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2311,6 +2340,12 @@ PrefabInstance:
     - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: en
       value: At least there's some kind of clue. Can you find this lady?
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162235148431787600, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
+      propertyPath: ru
+      value: "\u0425\u043E\u0442\u044C \u043A\u0430\u043A\u0430\u044F-\u0442\u043E
+        \u0437\u0430\u0446\u0435\u043F\u043A\u0430. \u0422\u044B \u043C\u043E\u0436\u0435\u0448\u044C
+        \u043D\u0430\u0439\u0442\u0438 \u044D\u0442\u0443 \u0434\u0430\u043C\u0443?"
       objectReference: {fileID: 0}
     - target: {fileID: 9092981023795913808, guid: 5975f509e99e36a409053fddb39795f5, type: 3}
       propertyPath: m_Pivot.x
