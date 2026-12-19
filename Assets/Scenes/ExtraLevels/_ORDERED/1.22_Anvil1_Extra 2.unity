@@ -351,7 +351,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.05}
   m_AnchorMax: {x: 1, y: 0.95}
-  m_AnchoredPosition: {x: -41, y: -18.480011}
+  m_AnchoredPosition: {x: -41, y: -18.47998}
   m_SizeDelta: {x: 94.31, y: 367.14}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &359873399
@@ -2924,6 +2924,34 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1312750879}
     m_Modifications:
+    - target: {fileID: 1396351263358521260, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2237377457224370731, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3040688381392720254, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3093020683370062038, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3341596742028886886, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3825923836688123012, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: rightOffset
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3825923836688123012, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: screenMarginPercent
+      value: 0.075
+      objectReference: {fileID: 0}
     - target: {fileID: 4954767524830124115, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
       propertyPath: m_Name
       value: Instruments
@@ -2970,6 +2998,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4954767524830124116, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5019641411836498757, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8040156340840434012, guid: 5fe57a6370363a94d857a9559b26a0b6, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

@@ -7,7 +7,7 @@ using System;
 
 public class Level : MonoBehaviour
 {
-    public bool isUpgragePurchased = false;
+    [HideInInspector] public bool isUpgragePurchased = true;
     //protected int instrumentChargeCoefficientForUpgrade = 2;
     public GameObject gameOver;
     public const int MAX_TOTAL_COLLECTED_PIECES = Instrument.BASE_CHARGE * 5;
@@ -67,6 +67,7 @@ public class Level : MonoBehaviour
 
     protected void Awake()
     {
+        isUpgragePurchased = true; // Убрать после прохождения Basic Launch
         GameEvents.OnSetupInstruments += GameEvents_OnSetupInstruments; // Передали массив инструментов через ивент
 
         remainingScoresDict = new();
