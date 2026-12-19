@@ -55,12 +55,14 @@ SpriteAtlas:
     - {fileID: 2800000, guid: a0c8f3bcc9ca45f4bacf79db487bd0d1, type: 3}
     - {fileID: 2800000, guid: 35748e191b5a12e4c9c4ff43f7404359, type: 3}
     - {fileID: 2800000, guid: b8a0d948984123a469decd710368bdc5, type: 3}
+    - {fileID: 2800000, guid: 824db101be719094c9db5015e9ada0ea, type: 3}
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
   m_MasterAtlas: {fileID: 0}
   m_PackedSprites:
   - {fileID: 21300000, guid: 350ff2f0229664b48aae0db61e1b3602, type: 3}
+  - {fileID: 21300000, guid: 824db101be719094c9db5015e9ada0ea, type: 3}
   - {fileID: 21300000, guid: b567f648aee45ce429efdd8a984e9c12, type: 3}
   - {fileID: 21300000, guid: b8a0d948984123a469decd710368bdc5, type: 3}
   - {fileID: 21300000, guid: 35748e191b5a12e4c9c4ff43f7404359, type: 3}
@@ -73,6 +75,7 @@ SpriteAtlas:
   - {fileID: 21300000, guid: ab9a9fdcb56aae946921a9a250784532, type: 3}
   m_PackedSpriteNamesToIndex:
   - BakerFrame
+  - Hammer
   - SmelterFrame
   - SolderingIronTip
   - SmelterTip

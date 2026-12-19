@@ -1,19 +1,16 @@
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+п»їusing UnityEngine;
 using UnityEngine.UI;
-using YG;
 
 public class StoryLevelSelectionMenu : MonoBehaviour
 {
     private Button[] levelButtons;
-    // Start is called before the first frame update
+
     void Start()
     {
         levelButtons = gameObject.GetComponentsInChildren<Button>();
         for (int i = 0; i < levelButtons.Length; i++)
         {
-            if (i <= YG2.saves.highestUnlockedLevelIndex - 1) // build index 0 => main menu, поэтому надо отнять единицу
+            if (i <= GameSaves.highestUnlockedLevelIndex - 1) // build index 0 => main menu, РїРѕСЌС‚РѕРјСѓ РЅР°РґРѕ РѕС‚РЅСЏС‚СЊ РµРґРёРЅРёС†Сѓ
             {
                 levelButtons[i].interactable = true;
                 levelButtons[i].GetComponent<Image>().color = Color.white;

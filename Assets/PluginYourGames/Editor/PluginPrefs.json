@@ -6,7 +6,7 @@
         },
         {
             "key": "SelectModuleToggle_YG2",
-            "value": "RedefinePlayerPrefs;RewardedAdv;CrazyGames;AutoTranslateLangs"
+            "value": "RedefinePlayerPrefs;RewardedAdv;CrazyGames;Authorization;InterstitialAdv;Leaderboards;Storage;Review;YandexGames"
         }
     ],
     "intPrefs": [

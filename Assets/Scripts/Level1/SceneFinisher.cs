@@ -1,6 +1,5 @@
-﻿using System;
-using System.Collections;
-using System.Collections.Generic;
+﻿using System.Collections;
+using CrazyGames;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
@@ -15,11 +14,47 @@ public class SceneFinisher : MonoBehaviour
     public Slider progressBar;
     public TextMeshProUGUI progressText;
 
-
     public void LoadNextScene()
     {
-        YG2.InterstitialAdvShow();
-        StartCoroutine(LoadAsyncScene());
+        string currentSceneName = SceneManager.GetActiveScene().name;
+
+        if (SceneManager.GetActiveScene().name == "level0" && !GameSaves.isFirstLevelCompleted)
+        {
+            GameSaves.isFirstLevelCompleted = true;
+            GameSaves.Save();
+        }
+
+        // По правилам CrazyGames не показываем рекламу после самого первого уровня (level0)
+        // или если игрок еще ни разу не завершал первый уровень
+        if (currentSceneName == "level0" || !GameSaves.isFirstLevelCompleted)
+        {
+            StartCoroutine(LoadAsyncScene());
+            return;
+        }
+
+        // Останавливаем геймплей перед показом рекламы (требование CrazyGames)
+        CrazySDK.Game.GameplayStop();
+
+        // Показываем межстраничную рекламу, а после закрытия/ошибки грузим следующую сцену
+        CrazySDK.Ad.RequestAd(CrazyAdType.Midgame,
+            () =>
+            {
+                // Реклама началась: отключаем звук
+                AudioListener.volume = 0f;
+            },
+            (error) =>
+            {
+                // Реклама не показалась (например, кулдаун): возвращаем звук и грузим сцену
+                AudioListener.volume = 1f;
+                StartCoroutine(LoadAsyncScene());
+            },
+            () =>
+            {
+                // Реклама завершилась: возвращаем звук и грузим сцену
+                AudioListener.volume = 1f;
+                StartCoroutine(LoadAsyncScene());
+            }
+        );
     }
 
     IEnumerator LoadAsyncScene()
@@ -32,19 +67,22 @@ public class SceneFinisher : MonoBehaviour
             yield break;
         }
 
-        AsyncOperation operation = SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().buildIndex + 1);
+        AsyncOperation operation = SceneManager.LoadSceneAsync(sceneIndex + 1);
         int FirstExtraLevelSceneNumber = SceneUtility.GetBuildIndexByScenePath("Assets/Scenes/ExtraLevels/_ORDERED/1.1_StartExtraLevels.unity");
-        if (sceneIndex >= YG2.saves.highestUnlockedLevelIndex && sceneIndex < FirstExtraLevelSceneNumber - 1)
+
+        if (sceneIndex >= GameSaves.highestUnlockedLevelIndex && sceneIndex < FirstExtraLevelSceneNumber - 1)
         {
-            YG2.saves.highestUnlockedLevelIndex = sceneIndex + 1;
-            YG2.SaveProgress();
-            YG2.SetLeaderboard("Leaderboard", YG2.saves.highestUnlockedLevelIndex);
+            GameSaves.highestUnlockedLevelIndex = sceneIndex + 1;
+            GameSaves.Save();
+            // Лидерборд Яндекса удален, так как в CrazySDK стандартные лидерборды не используются
         }
-        if (sceneIndex >= YG2.saves.highestUnlockedExtraLevelIndexDelta + FirstExtraLevelSceneNumber - 1)
+
+        if (sceneIndex >= GameSaves.highestUnlockedExtraLevelIndexDelta + FirstExtraLevelSceneNumber - 1)
         {
-            YG2.saves.highestUnlockedExtraLevelIndexDelta = sceneIndex + 2 - FirstExtraLevelSceneNumber;
-            YG2.SaveProgress();
+            GameSaves.highestUnlockedExtraLevelIndexDelta = sceneIndex + 2 - FirstExtraLevelSceneNumber;
+            GameSaves.Save();
         }
+
         operation.allowSceneActivation = false;
         bool isFadeStarted = false;
 
@@ -58,7 +96,6 @@ public class SceneFinisher : MonoBehaviour
 
         while (!operation.isDone)
         {
-            // Прогресс загрузки от 0 до 0.9 (до фактической активации сцены)
             float progress = Mathf.Clamp01(operation.progress / 0.9f);
 
             if (progressBar != null)
@@ -72,7 +109,6 @@ public class SceneFinisher : MonoBehaviour
                     progressText.text = $"Загрузка: {progress * 100f:F0}%";
                 else
                     progressText.text = $"Loading: {progress * 100f:F0}%";
-
             }
 
             if (operation.progress >= 0.9f && !isFadeStarted)
@@ -82,10 +118,12 @@ public class SceneFinisher : MonoBehaviour
                 endingCanvasGroup.DOFade(1, 2f).SetUpdate(true).OnComplete(() =>
                 {
                     Debug.Log("Анимация завершена");
+                    // Сообщаем платформе, что начинается следующий уровень
+                    CrazySDK.Game.GameplayStart();
                     operation.allowSceneActivation = true;
                 });
             }
-            // Ждем следующего кадра
+
             yield return null;
         }
     }

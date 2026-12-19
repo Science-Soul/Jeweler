@@ -1,6 +1,5 @@
-﻿using UnityEngine;
-using UnityEngine.UI;
-using YG;
+﻿using CrazyGames;
+using UnityEngine;
 
 public class InstrumentBooster : MonoBehaviour
 {
@@ -15,15 +14,29 @@ public class InstrumentBooster : MonoBehaviour
     // Повесьте этот метод на кнопку "Получить Молот за рекламу"
     public void WatchAdForInstrumentBoost()
     {
-        // Останавливаем геймплей перед открытием рекламы (требование Яндекса)
-        YG2.GameplayStop();
+        // Останавливаем геймплей перед открытием рекламы (требование CrazyGames)
+        CrazySDK.Game.GameplayStop();
 
-        // Первый параметр — любой текстовый ID для внутренней работы плагина
-        // Второй параметр — код, который выполнится ТОЛЬКО если игрок досмотрел рекламу
-        YG2.RewardedAdvShow("instrument_boost", () =>
-        {
-            BoostInstrumentCharge();
-        });
+        CrazySDK.Ad.RequestAd(CrazyAdType.Rewarded,
+            () =>
+            {
+                // Реклама началась: отключаем звук игры
+                AudioListener.volume = 0f;
+            },
+            (error) =>
+            {
+                // Ошибка или игрок закрыл рекламу раньше времени: возвращаем звук и возобновляем геймплей БЕЗ награды
+                Debug.LogWarning($"Не удалось показать Rewarded-рекламу: {error}");
+                AudioListener.volume = 1f;
+                CrazySDK.Game.GameplayStart();
+            },
+            () =>
+            {
+                // Игрок полностью досмотрел рекламу: возвращаем звук и выдаем награду
+                AudioListener.volume = 1f;
+                BoostInstrumentCharge();
+            }
+        );
     }
 
     private void BoostInstrumentCharge()
@@ -33,11 +46,9 @@ public class InstrumentBooster : MonoBehaviour
         // 1. Ваша логика добавления заряда инструмента или применения способности
         level.isUpgragePurchased = true;
 
-        // 2. Сохраняем прогресс, если бустеры сохраняются в облаке
-        // YG2.SaveProgress();
-
-        // 3. Возобновляем геймплей
-        YG2.GameplayStart();
+        // 2. Возобновляем геймплей
+        CrazySDK.Game.GameplayStart();
         gameObject.SetActive(false);
     }
 }
+

@@ -1,7 +1,7 @@
 ﻿using System.Linq;
+using CrazyGames;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using YG;
 
 public class LevelColorPiece : Level
 {
@@ -58,11 +58,16 @@ public class LevelColorPiece : Level
             gameOver.GetComponent<GameOver>().SetGameLayersInvisible();
             grid.gameOver = true;
 
+            // Сообщаем CrazyGames о победе игрока на уровне (опционально, улучшает вовлеченность)
+            CrazySDK.Game.HappyTime();
+
+            /*
             if (SceneManager.GetActiveScene().name == "level0")
             {
-                YG2.saves.isFirstLevelCompleted = true;
-                YG2.SaveProgress();
+                GameSaves.isFirstLevelCompleted = true;
+                GameSaves.Save();
             }
+            */
         }
     }
 }

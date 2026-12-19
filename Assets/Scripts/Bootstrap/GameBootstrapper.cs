@@ -1,5 +1,6 @@
 ﻿using UnityEngine;
 using UnityEngine.SceneManagement;
+using CrazyGames;
 using YG;
 
 public class GameBootstrapper : MonoBehaviour
@@ -8,35 +9,35 @@ public class GameBootstrapper : MonoBehaviour
     [SerializeField] private string firstLevelSceneName = "level0";
     [SerializeField] private string mainMenuSceneName = "_MainMenu";
 
-    private void OnEnable()
-    {
-        // Подписываемся на событие получения данных от SDK Яндекса
-        YG2.onGetSDKData += OnSDKReady;
-    }
-
-    private void OnDisable()
-    {
-        YG2.onGetSDKData -= OnSDKReady;
-    }
-
     private void Start()
     {
-        // Если SDK успел загрузиться еще до вызова Start — запускаем сразу
-        if (YG2.isSDKEnabled)
+        // Принудительно включаем английский язык для компонентов LanguageYG на всех сценах
+        YG2.SwitchLanguage("en");
+
+        // Инициализируем официальный CrazyGames SDK
+        CrazySDK.Init(() =>
         {
             OnSDKReady();
-        }
+        });
     }
 
     private void OnSDKReady()
     {
-        if (YG2.saves.isFirstLevelCompleted)
+        // Загружаем все сохранения из облака CrazyGames в статические поля GameSaves
+        GameSaves.Load();
+
+        if (GameSaves.isFirstLevelCompleted)
         {
+            // Если попадаем в меню — геймплей еще не начат
+            CrazySDK.Game.GameplayStop();
             SceneManager.LoadScene(mainMenuSceneName);
         }
         else
         {
+            // Если сразу загружаем первый уровень — сообщаем платформе о старте геймплея
+            CrazySDK.Game.GameplayStart();
             SceneManager.LoadScene(firstLevelSceneName);
         }
     }
+
 }
