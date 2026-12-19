@@ -3411,8 +3411,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 45.72}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 595.83997, y: 21}
-  m_SizeDelta: {x: 86.44, y: 172.88}
+  m_AnchoredPosition: {x: 606.69055, y: 21}
+  m_SizeDelta: {x: 86.44, y: 152.5039}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &676757457
 MonoBehaviour:
@@ -8233,7 +8233,7 @@ MonoBehaviour:
     languages:
       ru: 1
       en: 1
-      tr: 1
+      tr: 0
       az: 0
       be: 0
       he: 0
@@ -8261,7 +8261,8 @@ MonoBehaviour:
     fonts:
       defaultFont: []
       ru: []
-      en: []
+      en:
+      - {fileID: 12800000, guid: d6ccaa230c19c8c47907df1d01b84cb8, type: 3}
       tr: []
       az: []
       be: []
@@ -8652,7 +8653,7 @@ MonoBehaviour:
     languages:
       ru: 1
       en: 1
-      tr: 1
+      tr: 0
       az: 0
       be: 0
       he: 0
@@ -8680,7 +8681,8 @@ MonoBehaviour:
     fonts:
       defaultFont: []
       ru: []
-      en: []
+      en:
+      - {fileID: 12800000, guid: d6ccaa230c19c8c47907df1d01b84cb8, type: 3}
       tr: []
       az: []
       be: []
@@ -9948,7 +9950,7 @@ MonoBehaviour:
     languages:
       ru: 1
       en: 1
-      tr: 1
+      tr: 0
       az: 0
       be: 0
       he: 0
@@ -9976,7 +9978,8 @@ MonoBehaviour:
     fonts:
       defaultFont: []
       ru: []
-      en: []
+      en:
+      - {fileID: 12800000, guid: d6ccaa230c19c8c47907df1d01b84cb8, type: 3}
       tr: []
       az: []
       be: []

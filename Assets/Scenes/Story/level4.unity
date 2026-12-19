@@ -9347,7 +9347,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0426\u0415\u041B\u0418"
+  m_text: "\u0426\u0435\u043B\u0438"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 38a2a31d2377ec44e9e4c8724af52a3f, type: 2}
   m_sharedMaterial: {fileID: 7352514773222069254, guid: 38a2a31d2377ec44e9e4c8724af52a3f, type: 2}
@@ -9436,7 +9436,7 @@ MonoBehaviour:
     languages:
       ru: 1
       en: 1
-      tr: 1
+      tr: 0
       az: 0
       be: 0
       he: 0
@@ -9464,7 +9464,8 @@ MonoBehaviour:
     fonts:
       defaultFont: []
       ru: []
-      en: []
+      en:
+      - {fileID: 12800000, guid: d6ccaa230c19c8c47907df1d01b84cb8, type: 3}
       tr: []
       az: []
       be: []
@@ -9548,8 +9549,8 @@ MonoBehaviour:
       de: 
       hi: 
   text: 
-  ru: "\u0426\u0415\u041B\u0418"
-  en: GOALS
+  ru: "\u0426\u0435\u043B\u0438"
+  en: Goals
   tr: 
   az: 
   be: 

@@ -2289,7 +2289,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Jeweler \n"
+  m_text: "\u042E\u0432\u0435\u043B\u0438\u0440"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 38a2a31d2377ec44e9e4c8724af52a3f, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 547ca6d79583fd34eb4962620d6cb02a, type: 2}
@@ -2499,7 +2499,7 @@ MonoBehaviour:
       de: 
       hi: 
   text: 
-  ru: "Jeweler \n"
+  ru: "\u042E\u0432\u0435\u043B\u0438\u0440"
   en: Jeweler
   tr: 
   az: 
@@ -3878,7 +3878,9 @@ MonoBehaviour:
     fontsTMP:
       defaultFont: []
       ru: []
-      en: []
+      en:
+      - {fileID: 11400000, guid: 2857bc538dc7e3043b67da9684fb048f, type: 2}
+      - {fileID: 11400000, guid: 38a2a31d2377ec44e9e4c8724af52a3f, type: 2}
       tr: []
       az: []
       be: []
@@ -3933,7 +3935,7 @@ MonoBehaviour:
       de: 
       hi: 
   text: 
-  ru: "and the \nLost Light"
+  ru: "\u0438 \u0443\u0442\u0435\u0440\u044F\u043D\u043D\u044B\u0439 \u0441\u0432\u0435\u0442"
   en: "and the \nLost Light"
   tr: 
   az: 
@@ -3988,7 +3990,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "and the \nLost Light"
+  m_text: "\u0438 \u0443\u0442\u0435\u0440\u044F\u043D\u043D\u044B\u0439 \u0441\u0432\u0435\u0442"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 38a2a31d2377ec44e9e4c8724af52a3f, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 547ca6d79583fd34eb4962620d6cb02a, type: 2}
